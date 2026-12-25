@@ -1,33 +1,25 @@
 key,round_id,date,team,player,state,participation,observed_role,map_name,pov_coverage_sec,hud_valid_sec,error,updated_at
 R04_TEC_33Svan,R04,2026-12-15,TEC,33Svan,REPORTED,PLAYED,frontline_overwatch,Erangel (海岛),131.0,1005.0,,2026-12-25T20:40:27Z
-R04_Tianba_青稚,R04,2026-12-15,Tianba,青稚,REPORTED,PLAYED,flank_lurker,Erangel (海岛),901.0,1194.0,,2026-12-25T20:40:27Z
 R04_4AM_mingskr,R04,2026-12-15,4AM,mingskr,REPORTED,PLAYED,frontline_overwatch,Erangel (海岛),360.0,766.0,,2026-12-25T20:40:27Z
 R04_JDG_Paraboy,R04,2026-12-15,JDG,Paraboy,REPORTED,PLAYED,flank_lurker,Erangel (海岛),457.0,1007.0,,2026-12-25T20:40:27Z
 R05_TEC_33Svan,R05,2026-12-15,TEC,33Svan,REPORTED,PLAYED,frontline_overwatch,Erangel (海岛),222.0,897.0,,2026-12-25T20:40:27Z
 R05_JDG_Paraboy,R05,2026-12-15,JDG,Paraboy,REPORTED,PLAYED,flank_lurker,Erangel (海岛),398.0,1145.0,,2026-12-25T20:40:27Z
-R05_Tianba_青稚,R05,2026-12-15,Tianba,青稚,REPORTED,PLAYED,flank_lurker,Erangel (海岛),810.0,1266.0,,2026-12-25T20:40:27Z
 R05_4AM_mingskr,R05,2026-12-15,4AM,mingskr,REPORTED,PLAYED,frontline_overwatch,Erangel (海岛),447.0,975.0,,2026-12-25T20:40:27Z
-R06_Tianba_青稚,R06,2026-12-15,Tianba,青稚,REPORTED,PLAYED,flank_lurker,Rondo (荣都),980.0,1393.0,,2026-12-25T20:40:27Z
 R06_4AM_mingskr,R06,2026-12-15,4AM,mingskr,REPORTED,PLAYED,frontline_overwatch,Rondo (荣都),767.0,1579.0,,2026-12-25T20:40:27Z
 R06_TEC_33Svan,R06,2026-12-15,TEC,33Svan,REPORTED,PLAYED,frontline_overwatch,Rondo (荣都),94.0,1354.0,,2026-12-25T20:40:27Z
 R06_JDG_Paraboy,R06,2026-12-15,JDG,Paraboy,REPORTED,PLAYED,flank_lurker,Rondo (荣都),154.0,619.0,,2026-12-25T20:40:27Z
 R08_TEC_33Svan,R08,2026-12-16,TEC,33Svan,REPORTED,PLAYED,frontline_overwatch,Erangel (海岛),203.0,1216.0,,2026-12-25T20:40:27Z
-R10_Tianba_青稚,R10,2026-12-16,Tianba,青稚,REPORTED,PLAYED,flank_lurker,Erangel (海岛),640.0,1021.0,,2026-12-25T20:40:27Z
 R10_JDG_Paraboy,R10,2026-12-16,JDG,Paraboy,REPORTED,PLAYED,flank_lurker,Erangel (海岛),389.0,1181.0,,2026-12-25T20:40:27Z
 R08_JDG_Paraboy,R08,2026-12-16,JDG,Paraboy,REPORTED,PLAYED,flank_lurker,Erangel (海岛),276.0,833.0,,2026-12-25T20:40:27Z
 R09_JDG_Paraboy,R09,2026-12-16,JDG,Paraboy,REPORTED,PLAYED,flank_lurker,Miramar (沙漠),334.0,1125.0,,2026-12-25T20:40:27Z
 R08_4AM_mingskr,R08,2026-12-16,4AM,mingskr,REPORTED,PLAYED,frontline_overwatch,Erangel (海岛),0.0,0.0,,2026-12-25T20:40:27Z
 R10_TEC_33Svan,R10,2026-12-16,TEC,33Svan,REPORTED,PLAYED,frontline_overwatch,Erangel (海岛),248.0,992.0,,2026-12-25T20:40:27Z
-R09_Tianba_青稚,R09,2026-12-16,Tianba,青稚,REPORTED,PLAYED,flank_lurker,Miramar (沙漠),398.0,1320.0,,2026-12-25T20:40:27Z
 R10_4AM_mingskr,R10,2026-12-16,4AM,mingskr,REPORTED,PLAYED,frontline_overwatch,Erangel (海岛),4.0,373.0,,2026-12-25T20:40:27Z
-R08_Tianba_青稚,R08,2026-12-16,Tianba,青稚,REPORTED,PLAYED,flank_lurker,Erangel (海岛),949.0,1248.0,,2026-12-25T20:40:27Z
 R09_TEC_33Svan,R09,2026-12-16,TEC,33Svan,REPORTED,PLAYED,frontline_overwatch,Miramar (沙漠),110.0,1006.0,,2026-12-25T20:40:27Z
-R12_Tianba_青稚,R12,2026-12-16,Tianba,青稚,REPORTED,PLAYED,flank_lurker,Rondo (荣都),1214.0,1354.0,,2026-12-25T20:40:27Z
 R12_4AM_mingskr,R12,2026-12-16,4AM,mingskr,REPORTED,PLAYED,frontline_overwatch,Rondo (荣都),8.0,768.0,,2026-12-25T20:40:27Z
 R11_4AM_mingskr,R11,2026-12-16,4AM,mingskr,REPORTED,PLAYED,frontline_overwatch,Erangel (海岛),14.0,871.0,,2026-12-25T20:40:27Z
 R11_TEC_33Svan,R11,2026-12-16,TEC,33Svan,REPORTED,PLAYED,frontline_overwatch,Erangel (海岛),47.0,483.0,,2026-12-25T20:40:27Z
 R12_JDG_Paraboy,R12,2026-12-16,JDG,Paraboy,REPORTED,PLAYED,flank_lurker,Rondo (荣都),301.0,760.0,,2026-12-25T20:40:27Z
-R11_Tianba_青稚,R11,2026-12-16,Tianba,青稚,REPORTED,PLAYED,flank_lurker,Erangel (海岛),904.0,1291.0,,2026-12-25T20:40:27Z
 R11_JDG_Paraboy,R11,2026-12-16,JDG,Paraboy,REPORTED,PLAYED,flank_lurker,Erangel (海岛),260.0,719.0,,2026-12-25T20:40:27Z
 R07_TEC_33Svan,R07,2026-12-16,TEC,33Svan,BLOCKED,PLAYED,,Rondo,,,,2026-12-25T20:40:27Z
 R09_4AM_mingskr,R09,2026-12-16,4AM,mingskr,REPORTED,PLAYED,frontline_overwatch,Miramar (沙漠),4.0,1203.0,,2026-12-25T20:40:27Z

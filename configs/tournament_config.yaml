@@ -28,13 +28,6 @@ players:
     name: "mingskr"
     aliases: ["mingskr", "晓小剑", "4AM·mingskr", "4AM-mingskr"]
     initial_role: "架枪手"
-  - id: "Tianba_Qingzhi"
-    team: "Tianba"
-    team_zh: "天霸"
-    name: "青稚"
-    aliases: ["青稚", "Tianba·青稚", "Tianba-青稚", "QZ"]
-    initial_role: "自由人/架枪职责"
-
 sources:
   day1_main:
     bv: "BV1pUUTzYEUf"
@@ -44,17 +37,14 @@ sources:
       TEC: [11, 20]
       JDG: [21, 31]
       4AM: [43, 50]
-      Tianba: [[1, 10], [32, 42]]
     r04_priority_pages:
       TEC: [17, 18]
       JDG: [27, 28]
       4AM: [47, 48]
-      Tianba: [7, 8]
     r05_r06_priority_pages:
       TEC: [18, 19, 20]
       JDG: [28, 29, 30, 31]
       4AM: [48, 49, 50]
-      Tianba: [8, 9, 10]
   day2_main:
     bv: "BV1EpmUzBE8d"
     url: "https://www.bilibili.com/video/BV1EpmUzBE8d/"
@@ -63,7 +53,6 @@ sources:
       TEC: [11, 22]
       JDG: [23, 34]
       4AM: [54, 62]
-      Tianba: [[1, 10], [44, 53]]
   tec_supplement_1:
     bv: "BV1yAUTzPEFs"
     url: "https://www.bilibili.com/video/BV1yAUTzPEFs/"
