@@ -8,7 +8,7 @@ Reproducible quantitative case study and automated computer-vision video analysi
 |---|---|---|
 | **TEC** | **33Svan** | Target player — Traditional Overwatch (`架枪手`) |
 | **4AM** | **mingskr** | Same-role peer — Traditional Overwatch (`架枪手`) |
-| **JDG** | **Paraboy** | Upper-bound benchmark — Hybrid Lurker / Overwatch (`自由人/架枪职责`) |
+| **JDG** | **Paraboy** | Comparison cohort — Hybrid Lurker / Overwatch (`自由人/架枪职责`) |
 
 ## Verified 8-Round Summary (`R04–R06`, `R08–R12`)
 
