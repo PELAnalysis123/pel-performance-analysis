@@ -1,0 +1,7 @@
+video_key,bv,page,team,date,state,format_id,height,width,duration_sec,file_size_bytes,part_size_bytes,file_path,error,updated_at
+20261215_Tianba_BV1pUUTzYEUf_P07,BV1pUUTzYEUf,7,Tianba,20261215,DOWNLOADED,mp4720,720,764,1774.93,151874659,0,/home/antigravity/pel-performance-analysis/data/raw/20261215_Tianba_P07_720p.mp4,,2026-12-25T17:55:22Z
+20261215_TEC_BV1pUUTzYEUf_P17,BV1pUUTzYEUf,17,TEC,20261215,DOWNLOADED,mp4720,720,1280,1803.34,386986598,0,/home/antigravity/pel-performance-analysis/data/raw/20261215_TEC_P17_720p.mp4,,2026-12-25T17:56:14Z
+20261215_JDG_BV1pUUTzYEUf_P27,BV1pUUTzYEUf,27,JDG,20261215,DOWNLOADED,mp4720,720,1280,1808.69,361592010,0,/home/antigravity/pel-performance-analysis/data/raw/20261215_JDG_P27_720p.mp4,,2026-12-25T18:06:44Z
+20261215_4AM_BV1pUUTzYEUf_P47,BV1pUUTzYEUf,47,4AM,20261215,DOWNLOADED,mp4720,720,1280,1801.22,369542994,0,/home/antigravity/pel-performance-analysis/data/raw/20261215_4AM_P47_720p.mp4,,2026-12-25T18:07:20Z
+20261215_TEC_BV1pUUTzYEUf_P18,BV1pUUTzYEUf,18,TEC,20261215,DOWNLOADED,mp4720,720,1280,1802.66,319814239,0,/home/antigravity/pel-performance-analysis/data/raw/20261215_TEC_P18_720p.mp4,,2026-12-25T18:06:51Z
+20261215_JDG_BV1pUUTzYEUf_P28,BV1pUUTzYEUf,28,JDG,20261215,DOWNLOADING,mp4720,,,,,0,/home/antigravity/pel-performance-analysis/data/raw/20261215_JDG_P28_720p.mp4,,2026-12-25T17:59:21Z

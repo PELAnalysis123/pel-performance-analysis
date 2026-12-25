@@ -1,0 +1,73 @@
+candidate_id,team,player,clock,event_type,verdict,reason
+R04_TEC_001,TEC,33Svan,16:06,TEAMMATE_COMBAT_TRIGGER,FALSE_POSITIVE,OB 自由视角切镜 1 帧伪影，实际视角为白小纯（King 被 KSG 击倒）。
+R04_TEC_DIFF_015,TEC,33Svan,19:06,HUD_ROI_CHANGE,FALSE_POSITIVE,粉色时装移动穿过半透明 HUD 导致像素差分，弹药 (14/40) 与伤害 (0) 未变。
+R04_TEC_002,TEC,33Svan,19:16,TARGET_KNOCKED,CONFIRMED,守楼梯被 Tianba·Aching 击倒，DBS 维持 14/40 且伤害为 0。
+R04_4AM_005,4AM,mingskr,12:40,TARGET_KNOCKED,CONFIRMED,掩体对枪开火 2 发 (0 伤) 后被马家班·Sea 击倒。
+R04_4AM_006,4AM,mingskr,13:20,TARGET_HP_DROP,FALSE_POSITIVE,4AM 团灭后 OB 切至同槽位对手马家班·Sea (293 伤害)，已严格剔除。
+R04_JDG_DIFF_003,JDG,Paraboy,19:10,SHOOTING_WINDOW,CONFIRMED,4 倍连狙远距离 6 发零伤窗口 (132→132)。
+R04_JDG_DIFF_004,JDG,Paraboy,22:10,SHOOTING_WINDOW,CONFIRMED,4 倍连狙 2 发打 +88 伤并直接淘汰。
+R04_JDG_DIFF_005,JDG,Paraboy,22:20,SHOOTING_WINDOW,CONFIRMED,4 倍连狙 1 发对掩体/烟雾压制试探射击 (600→600)。
+R04_JDG_DIFF_006,JDG,Paraboy,24:13,SHOOTING_WINDOW,CONFIRMED,8 圈步枪 20 发打 +155 伤并直接淘汰。
+R05_TEC_004,TEC,33Svan,14:26,TEAMMATE_COMBAT_TRIGGER,CONFIRMED,B4 hold_angle：TEC·King 14:26 被击倒，33Svan 持 8 倍连狙预瞄蓝楼架枪观望，随后在 14:35-15:06 斩获 198 伤/1 淘汰。
+R05_TEC_DIFF_002,TEC,33Svan,08:22,HUD_ROI_CHANGE,FALSE_POSITIVE,OB 切镜至同槽位对手 浙江RSG·瑞rr (208→215 伤)，非 33Svan 视角，已严格剔除。
+R05_TEC_P19_DIFF_001,TEC,33Svan,15:58,SHOOTING_WINDOW,CONFIRMED,8 倍连狙 18 发 (21→3) 对蓝房区打出 +115 伤害 (198→313)。
+R05_TEC_P19_001,TEC,33Svan,16:57,TARGET_KNOCKED,CONFIRMED,33Svan 被 TC·Alan 击倒 (16:57) 并于 17:04 被补淘汰，最终定格 313 伤 / 1 淘汰。
+R05_4AM_011,4AM,mingskr,12:49,TARGET_KNOCKED,CONFIRMED,4AM·神森森_先倒后遭 KSG 冲击，mingskr 打出 54 伤害后于 12:49 被 KSG·北鸢 击倒、12:53 淘汰。
+R05_4AM_012,4AM,mingskr,13:34,TARGET_KNOCKED,FALSE_POSITIVE,mingskr 淘汰后 OB 切至同槽位 KSG·天宇 (179 伤)，已严格剔除。
+R05_4AM_P49_007,4AM,mingskr,22:45,TARGET_KNOCKED,FALSE_POSITIVE,4AM 团灭后 OB 切至同槽位 Tianba·麋鹿 / TC·wyy / JDG·江肖忍，已严格剔除。
+R05_JDG_P29a2_005,JDG,Paraboy,11:26,TEAMMATE_COMBAT_TRIGGER,FALSE_POSITIVE,JDG·苏楠 满血驾驶橙色跑车，车身橙红色像素触发 HP 条误报。
+R05_JDG_P29b_DIFF_004,JDG,Paraboy,21:35,SHOOTING_WINDOW,CONFIRMED,4 倍连狙山坡点杀打出 +97 伤害 (332→429) 并转化第 3 淘汰。
+R05_JDG_P29b_014,JDG,Paraboy,23:06,SHOOTING_WINDOW,CONFIRMED,4 倍连狙 19 发 (19→0) 打出 +182 伤害 (742→924)，击倒 STE·枫橙并收获 +1 助攻。
+R05_JDG_P29b_DIFF_007,JDG,Paraboy,25:04,SHOOTING_WINDOW,CONFIRMED,决赛圈步枪+手雷连收 2 淘汰 + 1 助攻 (1059→1123 HUD 伤害)，率 JDG 吃鸡并获本局 MVP。
+R06_TEC_001,TEC,33Svan,01:19,TARGET_KNOCKED,CONFIRMED,Life 1 落地 01:19 被击倒并于 01:22 淘汰（72 伤害），触发荣都返场机制并于 05:22 前重返战场。
+R06_TEC_002,TEC,33Svan,02:15,POV_SWITCH_NON_TEAM,FALSE_POSITIVE,TEC 直播间 OB 短暂切至 TJB·星y（槽位 1），非 TEC 队内视角，已排除。
+R06_TEC_003,TEC,33Svan,21:23,TARGET_KNOCKED,CONFIRMED,Life 2 21:23 遭击倒后被队友救起；随后 21:20-22:29 自由视角期间取得 1 淘汰，22:53 再倒并于 ~23:15 淘汰。
+R06_4AM_001,4AM,mingskr,02:58,ELIM_CONFIRMED,CONFIRMED,Life 1 新工小镇 M416 击倒并淘汰 TC·ZXiaoWen（累计 1 淘汰 197 伤害）。
+R06_4AM_002,4AM,mingskr,05:32,TARGET_KNOCKED,CONFIRMED,Life 1 房区对枪 M416 18 发 0 伤后被 TC·wyy_ 击倒并于 05:35 淘汰（311 伤/2 淘汰），06:13-06:26 荣都返场复活进入 Life 2。
+R06_4AM_003,4AM,mingskr,09:53,POV_SWITCH_NON_TEAM,FALSE_POSITIVE,OB 短暂切至 STE/马家班/NV 视角，非 4AM 队内数据，已严格排除。
+R06_4AM_004,4AM,mingskr,26:55,SHOOTING_WINDOW,CONFIRMED,Life 2 决赛圈 M416 10 发 +59 伤害（930→989），最终 3 淘汰 0 助攻 989 伤满编吃鸡（27:02）。
+R06_JDG_001,JDG,Paraboy,01:39,TARGET_ELIMINATED,CONFIRMED,Life 1 新工小镇 AKM 23 发 +100 伤击倒 Tianba·青稚z 后被 Tianba·麋鹿_ 击倒并于 01:39 淘汰（293 伤，01:54 队友补杀青稚z 计入第 2 淘汰）；~03:55 荣都返场进入 Life 2。
+R06_JDG_002,JDG,Paraboy,18:47,SHOOTING_WINDOW,CONFIRMED,Life 2 5 圈混战 +188 伤害斩获 2 淘汰（含马家班·WuGod），累计 4 淘汰 0 助攻 578 伤害。
+R06_JDG_003,JDG,Paraboy,19:22,TARGET_ELIMINATED,CONFIRMED,Life 2 19:14 倒地后于 19:22 被 KONE·浅陌 淘汰（JDG 19:24 团灭 #10）；19:25 后 OB 切至同槽位 KONE·Xin6/TJB·676 已严格剔除。
+R08_TEC_001,TEC,33Svan,16:20,TEAMMATE_COMBAT_TRIGGER,CONFIRMED,B4 hold_or_reposition：队友白小纯在树后被 TT·派大兴击倒，33Svan 持满弹 M416/M249 选择绕树掩体调整站位未立即开枪。
+R08_TEC_002,TEC,33Svan,22:17,TARGET_KNOCKED,CONFIRMED,非第一视角期间被 TT·思婷击倒（22:17）并于 22:19 补掉，最终定格 0 淘汰 / 1 助攻 / 80 伤害。
+R08_TEC_003,TEC,33Svan,24:05,TARGET_HP_DROP,FALSE_POSITIVE,TEC 已于 24:01 团灭（#3），P17 t>888s 为赛后 TT 胜利画面与选手镜头，已严格剔除。
+R08_4AM_P57_SLOT3,4AM,mingskr,03:25-15:12,POV_INTERVAL,FALSE_POSITIVE,4AM晓小剑 P57 全程为官方主视角转播，检测到的 15 段 4 号位视角均为他队（Tianba/TEC/马家班/Crab/MJ/KSG/KONE），已严格剔除（mingskr POV=0s）。
+R08_4AM_KF_001,4AM,mingskr,13:24,KILLFEED_ELIM_AND_KNOCK,CONFIRMED,官方主视角击杀播报核实：mingskr 于 13:24 步枪淘汰 TC·Alan（1 淘汰），同秒被 KONE·Xin6 手雷击倒并于 13:28 淘汰。
+R08_JDG_DIFF_003,JDG,Paraboy,18:01,SHOOTING_WINDOW,CONFIRMED,山坡低打高精准手雷炸出 +85 伤（190→275）并收获 +1 淘汰。
+R08_JDG_DIFF_005,JDG,Paraboy,19:09,HUD_ROI_CHANGE,FALSE_POSITIVE,OB 自由视角切镜伪影，非 Paraboy 第一视角。
+R08_JDG_SW02,JDG,Paraboy,21:19,SHOOTING_WINDOW,CONFIRMED,反斜投掷燃烧瓶/手雷命中 TEC·King 造成 +22 伤（294→316）。
+R08_JDG_DIFF_008,JDG,Paraboy,24:29,HUD_ROI_CHANGE,FALSE_POSITIVE,JDG 已于 22:34 团灭（#4），P29 t>916s 为赛后选手镜头与非本队画面，已严格剔除。
+R09_TEC_DIFF_007,TEC,33Svan,15:40,SHOOTING_WINDOW,CONFIRMED,6倍 M416 18发打+155伤（61→216）并淘汰 Crab·北斋。
+R09_TEC_011,TEC,33Svan,15:46,TEAMMATE_COMBAT_TRIGGER,CONFIRMED,队友咚咚掉血期间 33Svan 保持架枪站位并完成对 Crab·北斋补杀。
+R09_TEC_014,TEC,33Svan,17:37,TARGET_ELIMINATED,CONFIRMED,被 TC·wyy 击倒并补杀（17:35 倒地、17:37 淘汰，终局 HUD 1淘汰/0助攻/216伤）。
+R09_TEC_022,TEC,33Svan,19:15,TARGET_HP_DROP,FALSE_POSITIVE,TEC 团灭后 OB 切至同槽位 JDG·导师（410伤/4淘汰），已严格剔除。
+R09_4AM_SW01,4AM,mingskr,19:38,TARGET_KNOCKED,CONFIRMED,官方主舞台实拍：全息 Beryl 对枪打+25伤（47→72）后被 RSG·Order 击倒（4AM 首倒），19:51 被补淘汰。
+R09_JDG_DIFF_010,JDG,Paraboy,09:20,SHOOTING_WINDOW,CONFIRMED,房区近战 Beryl M762 24发打+109伤（0→109）淘汰 MJ·小鬼。
+R09_JDG_DIFF_016,JDG,Paraboy,16:26,TEAMMATE_COMBAT_TRIGGER,CONFIRMED,B4 队友江肖忍 16:24 倒地后立即 8倍连狙 11发打+35伤（109→144）火力支援。
+R09_JDG_DIFF_018,JDG,Paraboy,17:39,SHOOTING_WINDOW,CONFIRMED,8倍连狙远距离 13发打+10伤（237→247）。
+R09_JDG_043,JDG,Paraboy,22:15,TARGET_ELIMINATED,CONFIRMED,决赛圈残局最后输出 428→461（+33伤）后于 22:15 阵亡，JDG 生存排名 #5 团灭；后续自由视角与演播厅帧已严格剔除。
+R10_TEC_001,TEC,33Svan,19:46,SHOOTING_WINDOW,CONFIRMED,房顶 4 倍步枪开镜架点侦察 NV（41/233 弹药未开火，伤害保持 37）。
+R10_TEC_002,TEC,33Svan,22:12,TARGET_KNOCKED,CONFIRMED,门框近战持 DBS 连喷 3 发打 +118 伤（37→155）击倒 NV·Ruoxu 后被 NV·77H 淘汰（TEC #6 团灭）。
+R10_TEC_003,TEC,33Svan,22:15,POST_WIPE_OB,FALSE_POSITIVE,TEC 团灭后 OB 切至同槽位 NV·77H（215 伤害）及后续 JDG 视角，已严格剔除。
+R10_4AM_001,4AM,mingskr,09:31,KILL_FEED_ELIM,CONFIRMED,4AM vs TJB 团战击倒并淘汰 TJB·OnlyS / TJB·星y / TJB·676，包揽 4AM 全队 3 淘汰。
+R10_4AM_002,4AM,mingskr,10:02,DIRECT_POV_VERIFY,CONFIRMED,主视角切至 4AM·mingskr 4 秒（10:02-10:05），直拍核实 3 淘汰 / 0 助攻 / 276 伤害。
+R10_4AM_003,4AM,mingskr,14:23,TARGET_ELIM,CONFIRMED,独狼存活至 14:21 被 HHG·狼影击倒、14:23 淘汰（4AM #15 团灭），主视角其余非 4AM 槽位帧已剔除。
+R10_JDG_001,JDG,Paraboy,25:30,SHOOTING_WINDOW,CONFIRMED,击倒 RSG·Order 后红点步枪 5 发补伤 +19（336→355）。
+R10_JDG_002,JDG,Paraboy,25:53,SHOOTING_WINDOW,CONFIRMED,决赛圈近战 9 发步枪打 +76 伤（355→431）收割 RSG 拿下 5 淘汰，25:54 被 RSG·挽风击倒、26:00 被 TT·阿杰淘汰（JDG #2）。
+R10_JDG_003,JDG,Paraboy,27:08,POST_MATCH_OB,FALSE_POSITIVE,比赛结束后（>27:02）残留 4 秒 HUD 检测帧，已从 POV 覆盖率剔除。
+R11_TEC_DIFF_001,TEC,33Svan,03:34,HUD_ROI_CHANGE,FALSE_POSITIVE,切枪（M416 41/244→DBS 14/28）并上车导致 HUD 区域变化，无射击与伤害增量。
+R11_TEC_001,TEC,33Svan,10:23,TARGET_HP_DROP,CONFIRMED,10:22-10:23 持 DBS 仰打 KSG·天宇 2 发打 +82 伤（0→82），随即被击倒（10:23）并于 10:25 淘汰。
+R11_TEC_003,TEC,33Svan,10:50,TARGET_KNOCKED,FALSE_POSITIVE,TEC 已于 ~10:35 团灭（#14），此后 OB 切至 KSG·北斋与 HHG·微笑，严格剔除。
+R11_4AM_001,4AM,mingskr,19:03,POV_SNAPSHOT,CONFIRMED,4AM 直播间转播主视角于 19:03-19:04 切至 mingskr 直拍，核实 2 淘汰 / 1 助攻 / 444 伤。
+R11_4AM_002,4AM,mingskr,20:31,POV_SNAPSHOT,CONFIRMED,主视角于 20:31-20:42 切至 mingskr 直拍，核实 2 淘汰 / 1 助攻 / 570 伤；20:43 被 TC·Alan 击倒后由神森森拉起，21:15 被 TC·ZXiaoWen 淘汰（4AM #6）。
+R11_4AM_003,4AM,mingskr,16:41,HUD_ROI_CHANGE,FALSE_POSITIVE,主视角同槽位（Slot 3）切至 JDG·江肖忍/TC·wyy/Crab·北斋等非 4AM 选手，已全部严格剔除。
+R11_JDG_001,JDG,Paraboy,16:06,TARGET_KNOCKED,CONFIRMED,15:46-15:52 末次直拍核实 0 淘汰 / 0 助攻 / 70 伤；16:06 被 4AM·任击倒，16:12 淘汰（JDG 17:19 #9 团灭）。
+R11_JDG_005,JDG,Paraboy,20:06,TARGET_KNOCKED,FALSE_POSITIVE,JDG 已于 17:19 团灭，18:32 起 OB 切至 STE·野猫/TC·ZXiaoWen/KSG·北斋，严格剔除。
+R12_TEC_LINEUP_001,TEC,33Svan,01:13,LINEUP_CHECK,CONFIRMED_DNP,TEC 首发阵容经 01:13/11:34/16:34 三时段视觉核实为 King/白小纯/咚咚/路飞，33Svan 本局未出场（DNP）。
+R12_4AM_001,4AM,mingskr,01:46,KILL_FEED_ELIM,CONFIRMED,Tianba 视角左侧击杀信息核实 4AM·mingskr 霰弹枪淘汰 RSG·挽风。
+R12_4AM_002,4AM,mingskr,14:23,POV_SNAPSHOT,CONFIRMED,4AM 直播间主视角唯一一段 mingskr 直拍（14:23-14:30，8秒），HUD 核实 1 淘汰 / 1 助攻 / 334 伤害，掩体封烟未开枪。
+R12_4AM_003,4AM,mingskr,18:48,TEAM_WIPE,CONFIRMED,4AM 于 18:34-18:48 连续减员并由 STE·自然灿淘汰最后独狼 4AM·任，最终第 8 名（+1 排名分）；其余 35 段非 4AM 槽位 4 主视角切片已严格剔除。
+R12_JDG_SW01,JDG,Paraboy,06:45,SHOOTING_WINDOW,CONFIRMED,Life 1 庭院红点 M416 22 发打 +87 伤并收获 +1 淘汰（0→87）。
+R12_JDG_007,JDG,Paraboy,08:28,TARGET_KNOCKED,CONFIRMED,Life 1 山坡反打于 08:28 倒地、08:30 被 TT·派大兴补掉（换伤/雷伤 +38 至 125 伤），随后 09:21-09:28 荣都跳伞召回复活。
+R12_JDG_012,JDG,Paraboy,12:13,TARGET_KNOCKED,CONFIRMED,Life 2 房区墙角 M416 开火 6 发零伤（125→125）后于 12:13 倒地并被扶起；14:37-14:54 脱视角阵亡，JDG 于 15:04 团灭 #12，赛后/他队帧已严格剔除。

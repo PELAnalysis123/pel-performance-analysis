@@ -1,0 +1,107 @@
+tournament:
+  name: "PEL 2026 刺激杯突围赛首轮"
+  dates:
+    day1: "2026-12-15"
+    day2: "2026-12-16"
+  rounds:
+    day1: ["R01", "R02", "R03", "R04", "R05", "R06"]
+    day2: ["R07", "R08", "R09", "R10", "R11", "R12"]
+  primary_video_rounds: ["R04", "R05", "R06", "R08", "R09", "R10", "R11", "R12"]
+  pending_verification_rounds: ["R07"]
+
+players:
+  - id: "TEC_33Svan"
+    team: "TEC"
+    team_zh: "体坛"
+    name: "33Svan"
+    aliases: ["33Svan", "33", "TEC·33Svan", "TEC-33Svan"]
+    initial_role: "架枪手"
+  - id: "JDG_Paraboy"
+    team: "JDG"
+    team_zh: "JDG"
+    name: "Paraboy"
+    aliases: ["Paraboy", "伞兵", "朱伯丞", "JDG·Paraboy", "JDG-Paraboy"]
+    initial_role: "自由人/架枪职责"
+  - id: "4AM_mingskr"
+    team: "4AM"
+    team_zh: "4AM"
+    name: "mingskr"
+    aliases: ["mingskr", "晓小剑", "4AM·mingskr", "4AM-mingskr"]
+    initial_role: "架枪手"
+  - id: "Tianba_Qingzhi"
+    team: "Tianba"
+    team_zh: "天霸"
+    name: "青稚"
+    aliases: ["青稚", "Tianba·青稚", "Tianba-青稚", "QZ"]
+    initial_role: "自由人/架枪职责"
+
+sources:
+  day1_main:
+    bv: "BV1pUUTzYEUf"
+    url: "https://www.bilibili.com/video/BV1pUUTzYEUf/"
+    date: "2026-12-15"
+    candidate_pages:
+      TEC: [11, 20]
+      JDG: [21, 31]
+      4AM: [43, 50]
+      Tianba: [[1, 10], [32, 42]]
+    r04_priority_pages:
+      TEC: [17, 18]
+      JDG: [27, 28]
+      4AM: [47, 48]
+      Tianba: [7, 8]
+    r05_r06_priority_pages:
+      TEC: [18, 19, 20]
+      JDG: [28, 29, 30, 31]
+      4AM: [48, 49, 50]
+      Tianba: [8, 9, 10]
+  day2_main:
+    bv: "BV1EpmUzBE8d"
+    url: "https://www.bilibili.com/video/BV1EpmUzBE8d/"
+    date: "2026-12-16"
+    candidate_pages:
+      TEC: [11, 22]
+      JDG: [23, 34]
+      4AM: [54, 62]
+      Tianba: [[1, 10], [44, 53]]
+  tec_supplement_1:
+    bv: "BV1yAUTzPEFs"
+    url: "https://www.bilibili.com/video/BV1yAUTzPEFs/"
+    team: "TEC"
+  tec_supplement_2:
+    bv: "BV1tpmmzSEuf"
+    url: "https://www.bilibili.com/video/BV1tpmmzSEuf/"
+    team: "TEC"
+
+taxonomy:
+  target_types:
+    - "live_enemy"
+    - "vehicle"
+    - "smoke_or_cover_suppression"
+    - "knocked_enemy"
+    - "unconfirmed"
+  weapon_classes:
+    - "ar_auto"
+    - "ar_tap"
+    - "dmr"
+    - "bolt_sniper"
+    - "smg_shotgun"
+    - "throwable"
+    - "unknown"
+  distance_bands:
+    - "close_lt_30m"
+    - "mid_30_100m"
+    - "long_gt_100m"
+    - "unknown"
+  teammate_trigger_responses:
+    - "immediate_fire_or_suppression"
+    - "reposition_or_utility_support"
+    - "pinned_by_own_threat"
+    - "no_observable_support_unconstrained"
+    - "unobservable"
+  observed_roles:
+    - "frontline_overwatch"
+    - "flank_lurker"
+    - "rear_anchor_recall"
+    - "forced_entry"
+    - "unknown"

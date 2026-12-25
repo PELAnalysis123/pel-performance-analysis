@@ -1,0 +1,4 @@
+team,player,rounds_played,dnp_rounds,dmg_observed_rounds,total_elims,total_assists,match_deaths,total_deaths_incl_rondo,kd_match_deaths,kd_total_deaths,kda_total_deaths,total_damage_obs,adr,adr_boot95_ci,median_dmg,iqr_dmg,avg_survival_min,dpm,zero_dmg_rounds,total_pov_sec,pov_coverage_pct,live_shooting_windows,effective_window_pct,sw_bullets_spent,sw_dmg_per_bullet
+TEC,33Svan,7,1,7,3,1,7,8,0.43,0.38,0.5,918,131.1,65.4–207.3,82.0,76.0–185.5,18.9,6.94,1,1055.0,15.2,4,100.0,41,11.46
+4AM,mingskr,8,0,7,10,3,7,8,1.43,1.25,1.62,2295,327.9,113.4–600.7,276.0,63.0–452.0,17.53,18.1,1,1604.0,24.5,4,50.0,36,2.33
+JDG,Paraboy,8,0,8,24,5,6,8,4.0,3.0,3.62,4031,503.9,283.2–749.4,446.0,268.2–665.2,21.47,23.47,0,2569.0,34.8,14,85.7,183,5.91

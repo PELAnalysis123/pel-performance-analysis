@@ -1,0 +1,1137 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-25T20:40:27Z",
+  "videos": {
+    "20261215_Tianba_BV1pUUTzYEUf_P07": {
+      "video_key": "20261215_Tianba_BV1pUUTzYEUf_P07",
+      "state": "DOWNLOADED",
+      "history": [
+        {
+          "at": "2026-12-25T17:47:18Z",
+          "from": "PENDING",
+          "to": "DOWNLOADING",
+          "note": ""
+        },
+        {
+          "at": "2026-12-25T17:55:22Z",
+          "from": "DOWNLOADING",
+          "to": "DOWNLOADED",
+          "note": "Downloaded and verified on attempt 1"
+        }
+      ],
+      "bv": "BV1pUUTzYEUf",
+      "page": 7,
+      "cid": 44476990379,
+      "team": "Tianba",
+      "date": "20261215",
+      "format_id": "mp4720",
+      "expected_size_bytes": 151874659,
+      "part_size_bytes": 0,
+      "file_path": "/home/antigravity/pel-performance-analysis/data/raw/20261215_Tianba_P07_720p.mp4",
+      "error": "",
+      "updated_at": "2026-12-25T17:55:22Z",
+      "width": 764,
+      "height": 720,
+      "duration_sec": 1774.93,
+      "file_size_bytes": 151874659,
+      "note": "Downloaded and verified on attempt 1"
+    },
+    "20261215_TEC_BV1pUUTzYEUf_P17": {
+      "video_key": "20261215_TEC_BV1pUUTzYEUf_P17",
+      "state": "DOWNLOADED",
+      "history": [
+        {
+          "at": "2026-12-25T17:47:18Z",
+          "from": "PENDING",
+          "to": "DOWNLOADING",
+          "note": ""
+        },
+        {
+          "at": "2026-12-25T17:56:14Z",
+          "from": "DOWNLOADING",
+          "to": "DOWNLOADED",
+          "note": "Downloaded and verified on attempt 1"
+        }
+      ],
+      "bv": "BV1pUUTzYEUf",
+      "page": 17,
+      "cid": 44477252780,
+      "team": "TEC",
+      "date": "20261215",
+      "format_id": "mp4720",
+      "expected_size_bytes": 386986598,
+      "part_size_bytes": 0,
+      "file_path": "/home/antigravity/pel-performance-analysis/data/raw/20261215_TEC_P17_720p.mp4",
+      "error": "",
+      "updated_at": "2026-12-25T17:56:14Z",
+      "width": 1280,
+      "height": 720,
+      "duration_sec": 1803.34,
+      "file_size_bytes": 386986598,
+      "note": "Downloaded and verified on attempt 1"
+    },
+    "20261215_JDG_BV1pUUTzYEUf_P27": {
+      "video_key": "20261215_JDG_BV1pUUTzYEUf_P27",
+      "state": "DOWNLOADED",
+      "history": [
+        {
+          "at": "2026-12-25T17:47:18Z",
+          "from": "PENDING",
+          "to": "DOWNLOADING",
+          "note": ""
+        },
+        {
+          "at": "2026-12-25T18:06:44Z",
+          "from": "DOWNLOADING",
+          "to": "DOWNLOADED",
+          "note": "Downloaded and verified on attempt 1"
+        }
+      ],
+      "bv": "BV1pUUTzYEUf",
+      "page": 27,
+      "cid": 44478693512,
+      "team": "JDG",
+      "date": "20261215",
+      "format_id": "mp4720",
+      "expected_size_bytes": 361592010,
+      "part_size_bytes": 0,
+      "file_path": "/home/antigravity/pel-performance-analysis/data/raw/20261215_JDG_P27_720p.mp4",
+      "error": "",
+      "updated_at": "2026-12-25T18:06:44Z",
+      "width": 1280,
+      "height": 720,
+      "duration_sec": 1808.69,
+      "file_size_bytes": 361592010,
+      "note": "Downloaded and verified on attempt 1"
+    },
+    "20261215_4AM_BV1pUUTzYEUf_P47": {
+      "video_key": "20261215_4AM_BV1pUUTzYEUf_P47",
+      "state": "DOWNLOADED",
+      "history": [
+        {
+          "at": "2026-12-25T17:47:18Z",
+          "from": "PENDING",
+          "to": "DOWNLOADING",
+          "note": ""
+        },
+        {
+          "at": "2026-12-25T18:07:20Z",
+          "from": "DOWNLOADING",
+          "to": "DOWNLOADED",
+          "note": "Downloaded and verified on attempt 1"
+        }
+      ],
+      "bv": "BV1pUUTzYEUf",
+      "page": 47,
+      "cid": 44483281523,
+      "team": "4AM",
+      "date": "20261215",
+      "format_id": "mp4720",
+      "expected_size_bytes": 369542994,
+      "part_size_bytes": 0,
+      "file_path": "/home/antigravity/pel-performance-analysis/data/raw/20261215_4AM_P47_720p.mp4",
+      "error": "",
+      "updated_at": "2026-12-25T18:07:20Z",
+      "width": 1280,
+      "height": 720,
+      "duration_sec": 1801.22,
+      "file_size_bytes": 369542994,
+      "note": "Downloaded and verified on attempt 1"
+    },
+    "20261215_TEC_BV1pUUTzYEUf_P18": {
+      "video_key": "20261215_TEC_BV1pUUTzYEUf_P18",
+      "state": "DOWNLOADED",
+      "history": [
+        {
+          "at": "2026-12-25T17:59:21Z",
+          "from": "PENDING",
+          "to": "DOWNLOADING",
+          "note": ""
+        },
+        {
+          "at": "2026-12-25T18:06:51Z",
+          "from": "DOWNLOADING",
+          "to": "DOWNLOADED",
+          "note": "Downloaded and verified on attempt 1"
+        }
+      ],
+      "bv": "BV1pUUTzYEUf",
+      "page": 18,
+      "cid": 44480137976,
+      "team": "TEC",
+      "date": "20261215",
+      "format_id": "mp4720",
+      "expected_size_bytes": 319814239,
+      "part_size_bytes": 0,
+      "file_path": "/home/antigravity/pel-performance-analysis/data/raw/20261215_TEC_P18_720p.mp4",
+      "error": "",
+      "updated_at": "2026-12-25T18:06:51Z",
+      "width": 1280,
+      "height": 720,
+      "duration_sec": 1802.66,
+      "file_size_bytes": 319814239,
+      "note": "Downloaded and verified on attempt 1"
+    },
+    "20261215_JDG_BV1pUUTzYEUf_P28": {
+      "video_key": "20261215_JDG_BV1pUUTzYEUf_P28",
+      "state": "DOWNLOADING",
+      "history": [
+        {
+          "at": "2026-12-25T17:59:21Z",
+          "from": "PENDING",
+          "to": "DOWNLOADING",
+          "note": ""
+        }
+      ],
+      "bv": "BV1pUUTzYEUf",
+      "page": 28,
+      "cid": 44480792221,
+      "team": "JDG",
+      "date": "20261215",
+      "format_id": "mp4720",
+      "expected_size_bytes": 368479376,
+      "part_size_bytes": 0,
+      "file_path": "/home/antigravity/pel-performance-analysis/data/raw/20261215_JDG_P28_720p.mp4",
+      "error": "",
+      "updated_at": "2026-12-25T17:59:21Z"
+    }
+  },
+  "player_rounds": {
+    "R04_TEC_33Svan": {
+      "key": "R04_TEC_33Svan",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T18:06:28Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 1530 frames; 10 POV intervals; 25 candidates"
+        },
+        {
+          "at": "2026-12-25T18:20:51Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R04 validated & reported: dmg=0, elims=0"
+        }
+      ],
+      "round_id": "R04",
+      "date": "2026-12-15",
+      "team": "TEC",
+      "player": "33Svan",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 131.0,
+      "hud_valid_sec": 1005.0,
+      "note": "R04 reported: participation=PLAYED, dmg=0.0, elims=0.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "frontline_overwatch",
+      "map_name": "Erangel (海岛)"
+    },
+    "R04_Tianba_青稚": {
+      "key": "R04_Tianba_青稚",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T18:06:37Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 1325 frames; 4 POV intervals; 87 candidates"
+        },
+        {
+          "at": "2026-12-25T18:20:51Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R04 validated & reported: dmg=386, elims=1"
+        }
+      ],
+      "round_id": "R04",
+      "date": "2026-12-15",
+      "team": "Tianba",
+      "player": "青稚",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 901.0,
+      "hud_valid_sec": 1194.0,
+      "note": "R04 reported: participation=PLAYED, dmg=386.0, elims=1.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Erangel (海岛)"
+    },
+    "R04_4AM_mingskr": {
+      "key": "R04_4AM_mingskr",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T18:09:05Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 1430 frames; 23 POV intervals; 44 candidates"
+        },
+        {
+          "at": "2026-12-25T18:20:51Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R04 validated & reported: dmg=0, elims=0"
+        }
+      ],
+      "round_id": "R04",
+      "date": "2026-12-15",
+      "team": "4AM",
+      "player": "mingskr",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 360.0,
+      "hud_valid_sec": 766.0,
+      "note": "R04 reported: participation=PLAYED, dmg=0.0, elims=0.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "frontline_overwatch",
+      "map_name": "Erangel (海岛)"
+    },
+    "R04_JDG_Paraboy": {
+      "key": "R04_JDG_Paraboy",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T18:10:37Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 750 frames; 18 POV intervals; 15 candidates"
+        },
+        {
+          "at": "2026-12-25T18:20:51Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R04 validated & reported: dmg=927, elims=5"
+        }
+      ],
+      "round_id": "R04",
+      "date": "2026-12-15",
+      "team": "JDG",
+      "player": "Paraboy",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 457.0,
+      "hud_valid_sec": 1007.0,
+      "note": "R04 reported: participation=PLAYED, dmg=927.0, elims=5.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Erangel (海岛)"
+    },
+    "R05_TEC_33Svan": {
+      "key": "R05_TEC_33Svan",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T18:43:01Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 923 frames; 11 POV intervals; 7 candidates"
+        },
+        {
+          "at": "2026-12-25T19:14:30Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R05 validated & reported: dmg=313, elims=1, life=Life 1"
+        }
+      ],
+      "round_id": "R05",
+      "date": "2026-12-15",
+      "team": "TEC",
+      "player": "33Svan",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 222.0,
+      "hud_valid_sec": 897.0,
+      "note": "R05 reported: participation=PLAYED, dmg=313.0, elims=1.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "frontline_overwatch",
+      "map_name": "Erangel (海岛)"
+    },
+    "R05_JDG_Paraboy": {
+      "key": "R05_JDG_Paraboy",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T18:46:00Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 244 frames; 3 POV intervals; 3 candidates"
+        },
+        {
+          "at": "2026-12-25T19:14:30Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R05 validated & reported: dmg=1123, elims=6, life=Life 1"
+        }
+      ],
+      "round_id": "R05",
+      "date": "2026-12-15",
+      "team": "JDG",
+      "player": "Paraboy",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 398.0,
+      "hud_valid_sec": 1145.0,
+      "note": "R05 reported: participation=PLAYED, dmg=1123.0, elims=6.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Erangel (海岛)"
+    },
+    "R05_Tianba_青稚": {
+      "key": "R05_Tianba_青稚",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T18:46:52Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 711 frames; 4 POV intervals; 26 candidates"
+        },
+        {
+          "at": "2026-12-25T19:14:30Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R05 validated & reported: dmg=437, elims=1, life=Life 1"
+        }
+      ],
+      "round_id": "R05",
+      "date": "2026-12-15",
+      "team": "Tianba",
+      "player": "青稚",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 810.0,
+      "hud_valid_sec": 1266.0,
+      "note": "R05 reported: participation=PLAYED, dmg=437.0, elims=1.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Erangel (海岛)"
+    },
+    "R05_4AM_mingskr": {
+      "key": "R05_4AM_mingskr",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T18:46:54Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 540 frames; 7 POV intervals; 16 candidates"
+        },
+        {
+          "at": "2026-12-25T19:14:30Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R05 validated & reported: dmg=54, elims=0, life=Life 1"
+        }
+      ],
+      "round_id": "R05",
+      "date": "2026-12-15",
+      "team": "4AM",
+      "player": "mingskr",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 447.0,
+      "hud_valid_sec": 975.0,
+      "note": "R05 reported: participation=PLAYED, dmg=54.0, elims=0.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "frontline_overwatch",
+      "map_name": "Erangel (海岛)"
+    },
+    "R06_Tianba_青稚": {
+      "key": "R06_Tianba_青稚",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T18:47:45Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 455 frames; 9 POV intervals; 10 candidates"
+        },
+        {
+          "at": "2026-12-25T19:14:30Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R06 validated & reported: dmg=1022, elims=4, life=Life 1 + Life 2 (Respawn)"
+        }
+      ],
+      "round_id": "R06",
+      "date": "2026-12-15",
+      "team": "Tianba",
+      "player": "青稚",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 980.0,
+      "hud_valid_sec": 1393.0,
+      "note": "R06 reported: participation=PLAYED, dmg=1022.0, elims=4.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Rondo (荣都)"
+    },
+    "R06_4AM_mingskr": {
+      "key": "R06_4AM_mingskr",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T18:48:51Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 573 frames; 7 POV intervals; 24 candidates"
+        },
+        {
+          "at": "2026-12-25T19:14:30Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R06 validated & reported: dmg=989, elims=3, life=Life 1 + Life 2 (Respawn)"
+        }
+      ],
+      "round_id": "R06",
+      "date": "2026-12-15",
+      "team": "4AM",
+      "player": "mingskr",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 767.0,
+      "hud_valid_sec": 1579.0,
+      "note": "R06 reported: participation=PLAYED, dmg=989.0, elims=3.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "frontline_overwatch",
+      "map_name": "Rondo (荣都)"
+    },
+    "R06_TEC_33Svan": {
+      "key": "R06_TEC_33Svan",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T18:58:04Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 693 frames; 4 POV intervals; 19 candidates"
+        },
+        {
+          "at": "2026-12-25T19:14:30Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R06 validated & reported: dmg=72, elims=1, life=Life 1 + Life 2 (Respawn)"
+        }
+      ],
+      "round_id": "R06",
+      "date": "2026-12-15",
+      "team": "TEC",
+      "player": "33Svan",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 94.0,
+      "hud_valid_sec": 1354.0,
+      "note": "R06 reported: participation=PLAYED, dmg=72.0, elims=1.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "frontline_overwatch",
+      "map_name": "Rondo (荣都)"
+    },
+    "R06_JDG_Paraboy": {
+      "key": "R06_JDG_Paraboy",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T19:05:39Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 655 frames; 10 POV intervals; 15 candidates"
+        },
+        {
+          "at": "2026-12-25T19:14:30Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R06 validated & reported: dmg=578, elims=4, life=Life 1 + Life 2 (Respawn)"
+        }
+      ],
+      "round_id": "R06",
+      "date": "2026-12-15",
+      "team": "JDG",
+      "player": "Paraboy",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 154.0,
+      "hud_valid_sec": 619.0,
+      "note": "R06 reported: participation=PLAYED, dmg=578.0, elims=4.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Rondo (荣都)"
+    },
+    "R08_TEC_33Svan": {
+      "key": "R08_TEC_33Svan",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T19:37:30Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 472 frames; 2 POV intervals; 7 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R08 reported: participation=PLAYED, dmg=80.0, elims=0.0"
+        }
+      ],
+      "round_id": "R08",
+      "date": "2026-12-16",
+      "team": "TEC",
+      "player": "33Svan",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 203.0,
+      "hud_valid_sec": 1216.0,
+      "note": "R08 reported: participation=PLAYED, dmg=80.0, elims=0.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "frontline_overwatch",
+      "map_name": "Erangel (海岛)"
+    },
+    "R10_Tianba_青稚": {
+      "key": "R10_Tianba_青稚",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T19:38:38Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 432 frames; 1 POV intervals; 3 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R10 reported: participation=PLAYED, dmg=626.0, elims=3.0"
+        }
+      ],
+      "round_id": "R10",
+      "date": "2026-12-16",
+      "team": "Tianba",
+      "player": "青稚",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 640.0,
+      "hud_valid_sec": 1021.0,
+      "note": "R10 reported: participation=PLAYED, dmg=626.0, elims=3.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Erangel (海岛)"
+    },
+    "R10_JDG_Paraboy": {
+      "key": "R10_JDG_Paraboy",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T19:41:35Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 685 frames; 23 POV intervals; 6 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R10 reported: participation=PLAYED, dmg=431.0, elims=5.0"
+        }
+      ],
+      "round_id": "R10",
+      "date": "2026-12-16",
+      "team": "JDG",
+      "player": "Paraboy",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 389.0,
+      "hud_valid_sec": 1181.0,
+      "note": "R10 reported: participation=PLAYED, dmg=431.0, elims=5.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Erangel (海岛)"
+    },
+    "R08_JDG_Paraboy": {
+      "key": "R08_JDG_Paraboy",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T19:42:11Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 455 frames; 7 POV intervals; 9 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R08 reported: participation=PLAYED, dmg=316.0, elims=2.0"
+        }
+      ],
+      "round_id": "R08",
+      "date": "2026-12-16",
+      "team": "JDG",
+      "player": "Paraboy",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 276.0,
+      "hud_valid_sec": 833.0,
+      "note": "R08 reported: participation=PLAYED, dmg=316.0, elims=2.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Erangel (海岛)"
+    },
+    "R09_JDG_Paraboy": {
+      "key": "R09_JDG_Paraboy",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T19:43:39Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 147 frames; 5 POV intervals; 7 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R09 reported: participation=PLAYED, dmg=461.0, elims=1.0"
+        }
+      ],
+      "round_id": "R09",
+      "date": "2026-12-16",
+      "team": "JDG",
+      "player": "Paraboy",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 334.0,
+      "hud_valid_sec": 1125.0,
+      "note": "R09 reported: participation=PLAYED, dmg=461.0, elims=1.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Miramar (沙漠)"
+    },
+    "R08_4AM_mingskr": {
+      "key": "R08_4AM_mingskr",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T19:47:37Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 800 frames; 15 POV intervals; 26 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R08 reported: participation=PLAYED, dmg=nan, elims=1.0"
+        }
+      ],
+      "round_id": "R08",
+      "date": "2026-12-16",
+      "team": "4AM",
+      "player": "mingskr",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 0.0,
+      "hud_valid_sec": 0.0,
+      "note": "R08 reported: participation=PLAYED, dmg=nan, elims=1.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "frontline_overwatch",
+      "map_name": "Erangel (海岛)"
+    },
+    "R10_TEC_33Svan": {
+      "key": "R10_TEC_33Svan",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T19:50:47Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 580 frames; 3 POV intervals; 8 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R10 reported: participation=PLAYED, dmg=155.0, elims=0.0"
+        }
+      ],
+      "round_id": "R10",
+      "date": "2026-12-16",
+      "team": "TEC",
+      "player": "33Svan",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 248.0,
+      "hud_valid_sec": 992.0,
+      "note": "R10 reported: participation=PLAYED, dmg=155.0, elims=0.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "frontline_overwatch",
+      "map_name": "Erangel (海岛)"
+    },
+    "R09_Tianba_青稚": {
+      "key": "R09_Tianba_青稚",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T19:53:01Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 1004 frames; 42 POV intervals; 99 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R09 reported: participation=PLAYED, dmg=162.0, elims=1.0"
+        }
+      ],
+      "round_id": "R09",
+      "date": "2026-12-16",
+      "team": "Tianba",
+      "player": "青稚",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 398.0,
+      "hud_valid_sec": 1320.0,
+      "note": "R09 reported: participation=PLAYED, dmg=162.0, elims=1.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Miramar (沙漠)"
+    },
+    "R10_4AM_mingskr": {
+      "key": "R10_4AM_mingskr",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T19:55:12Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 250 frames; 7 POV intervals; 9 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R10 reported: participation=PLAYED, dmg=276.0, elims=3.0"
+        }
+      ],
+      "round_id": "R10",
+      "date": "2026-12-16",
+      "team": "4AM",
+      "player": "mingskr",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 4.0,
+      "hud_valid_sec": 373.0,
+      "note": "R10 reported: participation=PLAYED, dmg=276.0, elims=3.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "frontline_overwatch",
+      "map_name": "Erangel (海岛)"
+    },
+    "R08_Tianba_青稚": {
+      "key": "R08_Tianba_青稚",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T19:58:09Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 1281 frames; 5 POV intervals; 66 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R08 reported: participation=PLAYED, dmg=847.0, elims=1.0"
+        }
+      ],
+      "round_id": "R08",
+      "date": "2026-12-16",
+      "team": "Tianba",
+      "player": "青稚",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 949.0,
+      "hud_valid_sec": 1248.0,
+      "note": "R08 reported: participation=PLAYED, dmg=847.0, elims=1.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Erangel (海岛)"
+    },
+    "R09_TEC_33Svan": {
+      "key": "R09_TEC_33Svan",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T20:02:07Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 1401 frames; 24 POV intervals; 37 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R09 reported: participation=PLAYED, dmg=216.0, elims=1.0"
+        }
+      ],
+      "round_id": "R09",
+      "date": "2026-12-16",
+      "team": "TEC",
+      "player": "33Svan",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 110.0,
+      "hud_valid_sec": 1006.0,
+      "note": "R09 reported: participation=PLAYED, dmg=216.0, elims=1.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "frontline_overwatch",
+      "map_name": "Miramar (沙漠)"
+    },
+    "R12_Tianba_青稚": {
+      "key": "R12_Tianba_青稚",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T20:17:05Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 710 frames; 16 POV intervals; 25 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R12 reported: participation=PLAYED, dmg=619.0, elims=1.0"
+        }
+      ],
+      "round_id": "R12",
+      "date": "2026-12-16",
+      "team": "Tianba",
+      "player": "青稚",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 1214.0,
+      "hud_valid_sec": 1354.0,
+      "note": "R12 reported: participation=PLAYED, dmg=619.0, elims=1.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Rondo (荣都)"
+    },
+    "R12_4AM_mingskr": {
+      "key": "R12_4AM_mingskr",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T20:18:26Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 323 frames; 13 POV intervals; 9 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R12 reported: participation=PLAYED, dmg=334.0, elims=1.0"
+        }
+      ],
+      "round_id": "R12",
+      "date": "2026-12-16",
+      "team": "4AM",
+      "player": "mingskr",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 8.0,
+      "hud_valid_sec": 768.0,
+      "note": "R12 reported: participation=PLAYED, dmg=334.0, elims=1.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "frontline_overwatch",
+      "map_name": "Rondo (荣都)"
+    },
+    "R11_4AM_mingskr": {
+      "key": "R11_4AM_mingskr",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T20:18:50Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 632 frames; 23 POV intervals; 30 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R11 reported: participation=PLAYED, dmg=570.0, elims=2.0"
+        }
+      ],
+      "round_id": "R11",
+      "date": "2026-12-16",
+      "team": "4AM",
+      "player": "mingskr",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 14.0,
+      "hud_valid_sec": 871.0,
+      "note": "R11 reported: participation=PLAYED, dmg=570.0, elims=2.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "frontline_overwatch",
+      "map_name": "Erangel (海岛)"
+    },
+    "R11_TEC_33Svan": {
+      "key": "R11_TEC_33Svan",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T20:21:16Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 360 frames; 3 POV intervals; 1 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R11 reported: participation=PLAYED, dmg=82.0, elims=0.0"
+        }
+      ],
+      "round_id": "R11",
+      "date": "2026-12-16",
+      "team": "TEC",
+      "player": "33Svan",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 47.0,
+      "hud_valid_sec": 483.0,
+      "note": "R11 reported: participation=PLAYED, dmg=82.0, elims=0.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "frontline_overwatch",
+      "map_name": "Erangel (海岛)"
+    },
+    "R12_JDG_Paraboy": {
+      "key": "R12_JDG_Paraboy",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T20:21:18Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 627 frames; 15 POV intervals; 42 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R12 reported: participation=PLAYED, dmg=125.0, elims=1.0"
+        }
+      ],
+      "round_id": "R12",
+      "date": "2026-12-16",
+      "team": "JDG",
+      "player": "Paraboy",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 301.0,
+      "hud_valid_sec": 760.0,
+      "note": "R12 reported: participation=PLAYED, dmg=125.0, elims=1.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Rondo (荣都)"
+    },
+    "R11_Tianba_青稚": {
+      "key": "R11_Tianba_青稚",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T20:24:55Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 470 frames; 2 POV intervals; 19 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R11 reported: participation=PLAYED, dmg=560.0, elims=0.0"
+        }
+      ],
+      "round_id": "R11",
+      "date": "2026-12-16",
+      "team": "Tianba",
+      "player": "青稚",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 904.0,
+      "hud_valid_sec": 1291.0,
+      "note": "R11 reported: participation=PLAYED, dmg=560.0, elims=0.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Erangel (海岛)"
+    },
+    "R11_JDG_Paraboy": {
+      "key": "R11_JDG_Paraboy",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T20:25:09Z",
+          "from": "PENDING",
+          "to": "CANDIDATES_DETECTED",
+          "note": "Scanned 480 frames; 9 POV intervals; 17 candidates"
+        },
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "CANDIDATES_DETECTED",
+          "to": "REPORTED",
+          "note": "R11 reported: participation=PLAYED, dmg=70.0, elims=0.0"
+        }
+      ],
+      "round_id": "R11",
+      "date": "2026-12-16",
+      "team": "JDG",
+      "player": "Paraboy",
+      "participation": "PLAYED",
+      "pov_coverage_sec": 260.0,
+      "hud_valid_sec": 719.0,
+      "note": "R11 reported: participation=PLAYED, dmg=70.0, elims=0.0",
+      "updated_at": "2026-12-25T20:40:27Z",
+      "observed_role": "flank_lurker",
+      "map_name": "Erangel (海岛)"
+    },
+    "R07_TEC_33Svan": {
+      "key": "R07_TEC_33Svan",
+      "state": "BLOCKED",
+      "history": [
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "PENDING",
+          "to": "BLOCKED",
+          "note": "Excluded from primary video sample: TEC P13 broadcast public official OB, not independent team POV."
+        }
+      ],
+      "round_id": "R07",
+      "date": "2026-12-16",
+      "team": "TEC",
+      "player": "33Svan",
+      "participation": "PLAYED",
+      "map_name": "Rondo",
+      "note": "Excluded from primary video sample: TEC P13 broadcast public official OB, not independent team POV.",
+      "updated_at": "2026-12-25T20:40:27Z"
+    },
+    "R09_4AM_mingskr": {
+      "key": "R09_4AM_mingskr",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "PENDING",
+          "to": "REPORTED",
+          "note": "R09 reported: participation=PLAYED, dmg=72.0, elims=0.0"
+        }
+      ],
+      "round_id": "R09",
+      "date": "2026-12-16",
+      "team": "4AM",
+      "player": "mingskr",
+      "participation": "PLAYED",
+      "observed_role": "frontline_overwatch",
+      "map_name": "Miramar (沙漠)",
+      "pov_coverage_sec": 4.0,
+      "hud_valid_sec": 1203.0,
+      "note": "R09 reported: participation=PLAYED, dmg=72.0, elims=0.0",
+      "updated_at": "2026-12-25T20:40:27Z"
+    },
+    "R12_TEC_33Svan": {
+      "key": "R12_TEC_33Svan",
+      "state": "REPORTED",
+      "history": [
+        {
+          "at": "2026-12-25T20:40:27Z",
+          "from": "PENDING",
+          "to": "REPORTED",
+          "note": "R12 reported: participation=DNP, dmg=nan, elims=nan"
+        }
+      ],
+      "round_id": "R12",
+      "date": "2026-12-16",
+      "team": "TEC",
+      "player": "33Svan",
+      "participation": "DNP",
+      "observed_role": "DNP",
+      "map_name": "Rondo (荣都)",
+      "pov_coverage_sec": 0.0,
+      "hud_valid_sec": 0.0,
+      "note": "R12 reported: participation=DNP, dmg=nan, elims=nan",
+      "updated_at": "2026-12-25T20:40:27Z"
+    }
+  }
+}

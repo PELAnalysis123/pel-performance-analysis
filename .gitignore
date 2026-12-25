@@ -1,0 +1,19 @@
+# Raw & intermediate media (never redistribute full match recordings)
+data/raw/
+data/intermediate/
+*.mp4
+*.mp4.part
+*.m4s
+*.aria2
+*.log
+logs/
+checkpoints/
+manifests/*.lock
+
+# Python & OS
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.venv/
+venv/

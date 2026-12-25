@@ -1,0 +1,1250 @@
+{
+  "generated_at": "2026-12-25T17:44:17Z",
+  "sources": {
+    "day1_main": {
+      "bvid": "BV1pUUTzYEUf",
+      "aid": 117789612317148,
+      "title": "2026PEL刺激杯突围赛首轮第一天 各选手主播OB战队视角",
+      "owner": "PEL心如止水",
+      "pubdate": 1797327321,
+      "total_duration_sec": 105859,
+      "page_count": 61,
+      "pages": [
+        {
+          "page": 1,
+          "cid": 44472599879,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261215_165239",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=1"
+        },
+        {
+          "page": 2,
+          "cid": 44473651001,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261215_172240",
+          "duration_sec": 1498,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=2"
+        },
+        {
+          "page": 3,
+          "cid": 44473975145,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261215_175240",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=3"
+        },
+        {
+          "page": 4,
+          "cid": 44474630598,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261215_182241",
+          "duration_sec": 1803,
+          "width": 762,
+          "height": 720,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=4"
+        },
+        {
+          "page": 5,
+          "cid": 44475549274,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261215_185241",
+          "duration_sec": 1802,
+          "width": 762,
+          "height": 720,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=5"
+        },
+        {
+          "page": 6,
+          "cid": 44476075256,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261215_192241",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=6"
+        },
+        {
+          "page": 7,
+          "cid": 44476990379,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261215_195242",
+          "duration_sec": 1775,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=7"
+        },
+        {
+          "page": 8,
+          "cid": 44479351374,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261215_202242",
+          "duration_sec": 1811,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=8"
+        },
+        {
+          "page": 9,
+          "cid": 44479613058,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261215_205242",
+          "duration_sec": 1801,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=9"
+        },
+        {
+          "page": 10,
+          "cid": 44479875364,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261215_212243",
+          "duration_sec": 1717,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=10"
+        },
+        {
+          "page": 11,
+          "cid": 44472927655,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC 突围赛 官号直播间_20261215_165608",
+          "duration_sec": 1804,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=11"
+        },
+        {
+          "page": 12,
+          "cid": 44474699356,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC 突围赛 官号直播间_20261215_172608",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=12"
+        },
+        {
+          "page": 13,
+          "cid": 44474959069,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC 突围赛 官号直播间_20261215_175610",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=13"
+        },
+        {
+          "page": 14,
+          "cid": 44475158454,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC 突围赛 官号直播间_20261215_182610",
+          "duration_sec": 1803,
+          "width": 1280,
+          "height": 720,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=14"
+        },
+        {
+          "page": 15,
+          "cid": 44475876997,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC 突围赛 官号直播间_20261215_185611",
+          "duration_sec": 1803,
+          "width": 1280,
+          "height": 720,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=15"
+        },
+        {
+          "page": 16,
+          "cid": 44476401255,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC 突围赛 官号直播间_20261215_192612",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=16"
+        },
+        {
+          "page": 17,
+          "cid": 44477252780,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC 突围赛 官号直播间_20261215_195612",
+          "duration_sec": 1804,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=17"
+        },
+        {
+          "page": 18,
+          "cid": 44480137976,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC 突围赛 官号直播间_20261215_202613",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=18"
+        },
+        {
+          "page": 19,
+          "cid": 44480397804,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC 突围赛 官号直播间_20261215_205613",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=19"
+        },
+        {
+          "page": 20,
+          "cid": 44480596402,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC 突围赛 官号直播间_20261215_212614",
+          "duration_sec": 1392,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=20"
+        },
+        {
+          "page": 21,
+          "cid": 44471878361,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.3万_20261215_164403",
+          "duration_sec": 1809,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=21"
+        },
+        {
+          "page": 22,
+          "cid": 44477648866,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.3万_20261215_171404",
+          "duration_sec": 1809,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=22"
+        },
+        {
+          "page": 23,
+          "cid": 44477908397,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.3万_20261215_174406",
+          "duration_sec": 1807,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=23"
+        },
+        {
+          "page": 24,
+          "cid": 44478105025,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.3万_20261215_181407",
+          "duration_sec": 1808,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=24"
+        },
+        {
+          "page": 25,
+          "cid": 44478300663,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.3万_20261215_184407",
+          "duration_sec": 1807,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=25"
+        },
+        {
+          "page": 26,
+          "cid": 44478497260,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.3万_20261215_191409",
+          "duration_sec": 1808,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=26"
+        },
+        {
+          "page": 27,
+          "cid": 44478693512,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.3万_20261215_194410",
+          "duration_sec": 1809,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=27"
+        },
+        {
+          "page": 28,
+          "cid": 44480792221,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.4万_20261215_201411",
+          "duration_sec": 1805,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=28"
+        },
+        {
+          "page": 29,
+          "cid": 44480990568,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.4万_20261215_204411",
+          "duration_sec": 1807,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=29"
+        },
+        {
+          "page": 30,
+          "cid": 44481249867,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.4万_20261215_211412",
+          "duration_sec": 1808,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=30"
+        },
+        {
+          "page": 31,
+          "cid": 44481446224,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.4万_20261215_214413",
+          "duration_sec": 1482,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=31"
+        },
+        {
+          "page": 32,
+          "cid": 44472140539,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261215_163655",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=32"
+        },
+        {
+          "page": 33,
+          "cid": 44481708424,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261215_170656",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=33"
+        },
+        {
+          "page": 34,
+          "cid": 44481711969,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261215_173657",
+          "duration_sec": 1801,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=34"
+        },
+        {
+          "page": 35,
+          "cid": 44481777641,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261215_180658",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=35"
+        },
+        {
+          "page": 36,
+          "cid": 44481904693,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261215_183659",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=36"
+        },
+        {
+          "page": 37,
+          "cid": 44481970884,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261215_190700",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=37"
+        },
+        {
+          "page": 38,
+          "cid": 44482036321,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261215_193701",
+          "duration_sec": 1804,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=38"
+        },
+        {
+          "page": 39,
+          "cid": 44482039741,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261215_200702",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=39"
+        },
+        {
+          "page": 40,
+          "cid": 44482105130,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261215_203703",
+          "duration_sec": 1804,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=40"
+        },
+        {
+          "page": 41,
+          "cid": 44482233061,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261215_210704",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=41"
+        },
+        {
+          "page": 42,
+          "cid": 44482298854,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261215_213705",
+          "duration_sec": 901,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=42"
+        },
+        {
+          "page": 43,
+          "cid": 44482495285,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261215_175411",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=43"
+        },
+        {
+          "page": 44,
+          "cid": 44482693419,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261215_182411",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=44"
+        },
+        {
+          "page": 45,
+          "cid": 44482890524,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261215_185411",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=45"
+        },
+        {
+          "page": 46,
+          "cid": 44483086446,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261215_192411",
+          "duration_sec": 1804,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=46"
+        },
+        {
+          "page": 47,
+          "cid": 44483281523,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261215_195412",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=47"
+        },
+        {
+          "page": 48,
+          "cid": 44483414850,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261215_202413",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=48"
+        },
+        {
+          "page": 49,
+          "cid": 44483608938,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261215_205413",
+          "duration_sec": 1804,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=49"
+        },
+        {
+          "page": 50,
+          "cid": 44483741900,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261215_212414",
+          "duration_sec": 1373,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=50"
+        },
+        {
+          "page": 51,
+          "cid": 44484001826,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261215_165214",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=51"
+        },
+        {
+          "page": 52,
+          "cid": 44484134318,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261215_172215",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=52"
+        },
+        {
+          "page": 53,
+          "cid": 44484265642,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261215_175215",
+          "duration_sec": 1804,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=53"
+        },
+        {
+          "page": 54,
+          "cid": 44484396247,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261215_182216",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=54"
+        },
+        {
+          "page": 55,
+          "cid": 44484526587,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261215_185217",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=55"
+        },
+        {
+          "page": 56,
+          "cid": 44484657290,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261215_192217",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=56"
+        },
+        {
+          "page": 57,
+          "cid": 44484725705,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261215_195218",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=57"
+        },
+        {
+          "page": 58,
+          "cid": 44484855935,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261215_202219",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=58"
+        },
+        {
+          "page": 59,
+          "cid": 44484985441,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261215_205220",
+          "duration_sec": 1676,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=59"
+        },
+        {
+          "page": 60,
+          "cid": 44485052545,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261215_212028",
+          "duration_sec": 1805,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=60"
+        },
+        {
+          "page": 61,
+          "cid": 44485119626,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261215_215029",
+          "duration_sec": 242,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1pUUTzYEUf/?p=61"
+        }
+      ],
+      "fetched_at": "2026-12-25T17:44:18Z"
+    },
+    "day2_main": {
+      "bvid": "BV1EpmUzBE8d",
+      "aid": 117795266240387,
+      "title": "2026PEL刺激杯突围赛首轮第二天 各选手主播OB战队视角",
+      "owner": "PEL心如止水",
+      "pubdate": 1797413497,
+      "total_duration_sec": 100992,
+      "page_count": 62,
+      "pages": [
+        {
+          "page": 1,
+          "cid": 44500256225,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261216_170128",
+          "duration_sec": 1801,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=1"
+        },
+        {
+          "page": 2,
+          "cid": 44501303530,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261216_173128",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=2"
+        },
+        {
+          "page": 3,
+          "cid": 44503534992,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261216_180129",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=3"
+        },
+        {
+          "page": 4,
+          "cid": 44503860760,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261216_183130",
+          "duration_sec": 1801,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=4"
+        },
+        {
+          "page": 5,
+          "cid": 44504123383,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261216_190130",
+          "duration_sec": 1804,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=5"
+        },
+        {
+          "page": 6,
+          "cid": 44505893876,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261216_193131",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=6"
+        },
+        {
+          "page": 7,
+          "cid": 44506155776,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261216_200131",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=7"
+        },
+        {
+          "page": 8,
+          "cid": 44506482279,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261216_203132",
+          "duration_sec": 1804,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=8"
+        },
+        {
+          "page": 9,
+          "cid": 44507203985,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261216_210132",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=9"
+        },
+        {
+          "page": 10,
+          "cid": 44507467012,
+          "part": "天霸电子竞技俱乐部_刺激杯天霸第一视角_20261216_213133",
+          "duration_sec": 652,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=10"
+        },
+        {
+          "page": 11,
+          "cid": 44500388487,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC官号直播间_20261216_170234",
+          "duration_sec": 1804,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=11"
+        },
+        {
+          "page": 12,
+          "cid": 44501566357,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC官号直播间_20261216_173234",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=12"
+        },
+        {
+          "page": 13,
+          "cid": 44501960764,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC官号直播间_20261216_180234",
+          "duration_sec": 892,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=13"
+        },
+        {
+          "page": 14,
+          "cid": 44504387137,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC官号直播间_20261216_181737",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=14"
+        },
+        {
+          "page": 15,
+          "cid": 44504844615,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC官号直播间_20261216_184738",
+          "duration_sec": 77,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=15"
+        },
+        {
+          "page": 16,
+          "cid": 44504846146,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC官号直播间_20261216_184901",
+          "duration_sec": 3,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=16"
+        },
+        {
+          "page": 17,
+          "cid": 44504845963,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC官号直播间_20261216_184903",
+          "duration_sec": 1449,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=17"
+        },
+        {
+          "page": 18,
+          "cid": 44505105179,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC官号直播间_20261216_191325",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=18"
+        },
+        {
+          "page": 19,
+          "cid": 44507596883,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC官号直播间_20261216_194325",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=19"
+        },
+        {
+          "page": 20,
+          "cid": 44507793344,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC官号直播间_20261216_201326",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=20"
+        },
+        {
+          "page": 21,
+          "cid": 44507990454,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC官号直播间_20261216_204326",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=21"
+        },
+        {
+          "page": 22,
+          "cid": 44508187016,
+          "part": "湖南TEC体坛和平精英分部_刺激杯 TEC官号直播间_20261216_211327",
+          "duration_sec": 1076,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=22"
+        },
+        {
+          "page": 23,
+          "cid": 44499405512,
+          "part": "和平慢镜头_【重播】刺激杯JDG第一视角关注13.4万_20261216_164707",
+          "duration_sec": 1800,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=23"
+        },
+        {
+          "page": 24,
+          "cid": 44502158343,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.4万_20261216_171708",
+          "duration_sec": 1807,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=24"
+        },
+        {
+          "page": 25,
+          "cid": 44502224271,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.4万_20261216_174708",
+          "duration_sec": 1809,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=25"
+        },
+        {
+          "page": 26,
+          "cid": 44502814547,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.4万_20261216_171708",
+          "duration_sec": 1807,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=26"
+        },
+        {
+          "page": 27,
+          "cid": 44502879546,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.4万_20261216_174708",
+          "duration_sec": 1809,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=27"
+        },
+        {
+          "page": 28,
+          "cid": 44503007641,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.4万_20261216_181709",
+          "duration_sec": 1806,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=28"
+        },
+        {
+          "page": 29,
+          "cid": 44503075495,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.4万_20261216_184710",
+          "duration_sec": 1808,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=29"
+        },
+        {
+          "page": 30,
+          "cid": 44508514455,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.4万_20261216_191710",
+          "duration_sec": 1807,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=30"
+        },
+        {
+          "page": 31,
+          "cid": 44508580627,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.4万_20261216_194711",
+          "duration_sec": 1809,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=31"
+        },
+        {
+          "page": 32,
+          "cid": 44508710160,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.4万_20261216_201712",
+          "duration_sec": 1807,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=32"
+        },
+        {
+          "page": 33,
+          "cid": 44508777731,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.4万_20261216_204713",
+          "duration_sec": 1808,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=33"
+        },
+        {
+          "page": 34,
+          "cid": 44508906275,
+          "part": "和平慢镜头_刺激杯JDG第一视角关注13.4万_20261216_211714",
+          "duration_sec": 1650,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=34"
+        },
+        {
+          "page": 35,
+          "cid": 44499470220,
+          "part": "酷酷Coolboy_酷酷Coolboy正在直播_20261216_162347",
+          "duration_sec": 857,
+          "width": 720,
+          "height": 1280,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=35"
+        },
+        {
+          "page": 36,
+          "cid": 44499601936,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261216_165534",
+          "duration_sec": 1713,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=36"
+        },
+        {
+          "page": 37,
+          "cid": 44508973313,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261216_182420",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=37"
+        },
+        {
+          "page": 38,
+          "cid": 44509234742,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261216_185420",
+          "duration_sec": 1804,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=38"
+        },
+        {
+          "page": 39,
+          "cid": 44509433811,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261216_192421",
+          "duration_sec": 1805,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=39"
+        },
+        {
+          "page": 40,
+          "cid": 44509694356,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261216_195422",
+          "duration_sec": 1804,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=40"
+        },
+        {
+          "page": 41,
+          "cid": 44509954815,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261216_202423",
+          "duration_sec": 1379,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=41"
+        },
+        {
+          "page": 42,
+          "cid": 44510089204,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261216_204720",
+          "duration_sec": 1793,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=42"
+        },
+        {
+          "page": 43,
+          "cid": 44510349370,
+          "part": "酷酷Coolboy_PEL战地BB机-刺激杯突围赛_20261216_211720",
+          "duration_sec": 998,
+          "width": 1920,
+          "height": 1810,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=43"
+        },
+        {
+          "page": 44,
+          "cid": 44510544509,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261216_165849",
+          "duration_sec": 1804,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=44"
+        },
+        {
+          "page": 45,
+          "cid": 44510742779,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261216_172850",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=45"
+        },
+        {
+          "page": 46,
+          "cid": 44510938747,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261216_175850",
+          "duration_sec": 1111,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=46"
+        },
+        {
+          "page": 47,
+          "cid": 44511069457,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261216_182225",
+          "duration_sec": 1801,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=47"
+        },
+        {
+          "page": 48,
+          "cid": 44511265302,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261216_185227",
+          "duration_sec": 1801,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=48"
+        },
+        {
+          "page": 49,
+          "cid": 44511398539,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261216_192228",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=49"
+        },
+        {
+          "page": 50,
+          "cid": 44511592612,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261216_195229",
+          "duration_sec": 1801,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=50"
+        },
+        {
+          "page": 51,
+          "cid": 44511724223,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261216_202230",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=51"
+        },
+        {
+          "page": 52,
+          "cid": 44511854895,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261216_205231",
+          "duration_sec": 1801,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=52"
+        },
+        {
+          "page": 53,
+          "cid": 44511923776,
+          "part": "逐梦电竞-邦邦队_PEL刺激杯 OB天霸战队第一视角_20261216_212232",
+          "duration_sec": 1410,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=53"
+        },
+        {
+          "page": 54,
+          "cid": 44512184029,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261216_171200",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=54"
+        },
+        {
+          "page": 55,
+          "cid": 44512316467,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261216_174201",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=55"
+        },
+        {
+          "page": 56,
+          "cid": 44512448112,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261216_181203",
+          "duration_sec": 1804,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=56"
+        },
+        {
+          "page": 57,
+          "cid": 44512579261,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261216_184205",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=57"
+        },
+        {
+          "page": 58,
+          "cid": 44512710083,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261216_191206",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=58"
+        },
+        {
+          "page": 59,
+          "cid": 44512840416,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261216_194207",
+          "duration_sec": 1803,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=59"
+        },
+        {
+          "page": 60,
+          "cid": 44512969803,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261216_201208",
+          "duration_sec": 1802,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=60"
+        },
+        {
+          "page": 61,
+          "cid": 44513038159,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261216_204209",
+          "duration_sec": 1804,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=61"
+        },
+        {
+          "page": 62,
+          "cid": 44513166935,
+          "part": "4AM晓小剑(直播号)_刺激杯4AM第一视角_20261216_211210",
+          "duration_sec": 1160,
+          "width": 1920,
+          "height": 1080,
+          "url": "https://www.bilibili.com/video/BV1EpmUzBE8d/?p=62"
+        }
+      ],
+      "fetched_at": "2026-12-25T17:44:19Z"
+    },
+    "tec_supplement_1": {
+      "bvid": "BV1yAUTzPEFs",
+      "aid": 117790182739919,
+      "title": "20261215刺激杯首轮突围赛，首发白小纯、king、33、cdd（含弹幕，主播：TEC西门风），第四场开始有主队（TEC）视角啦！",
+      "owner": "蓝采荷田田",
+      "pubdate": 1797336137,
+      "total_duration_sec": 10238,
+      "page_count": 5,
+      "pages": [
+        {
+          "page": 1,
+          "cid": 44475679574,
+          "part": "第一场、第二场",
+          "duration_sec": 3969,
+          "width": 1514,
+          "height": 880,
+          "url": "https://www.bilibili.com/video/BV1yAUTzPEFs/?p=1"
+        },
+        {
+          "page": 2,
+          "cid": 44476072067,
+          "part": "第三场",
+          "duration_sec": 2162,
+          "width": 1516,
+          "height": 880,
+          "url": "https://www.bilibili.com/video/BV1yAUTzPEFs/?p=2"
+        },
+        {
+          "page": 3,
+          "cid": 44476600203,
+          "part": "第四场（有主视角啦！快来看！）",
+          "duration_sec": 1331,
+          "width": 1522,
+          "height": 882,
+          "url": "https://www.bilibili.com/video/BV1yAUTzPEFs/?p=3"
+        },
+        {
+          "page": 4,
+          "cid": 44477517734,
+          "part": "第五场（求求你们啦，醒醒！）",
+          "duration_sec": 1085,
+          "width": 1508,
+          "height": 872,
+          "url": "https://www.bilibili.com/video/BV1yAUTzPEFs/?p=4"
+        },
+        {
+          "page": 5,
+          "cid": 44478631364,
+          "part": "第六场（感觉来了点，但今天最后一场了，求你们，明天保持住！）",
+          "duration_sec": 1691,
+          "width": 1510,
+          "height": 874,
+          "url": "https://www.bilibili.com/video/BV1yAUTzPEFs/?p=5"
+        }
+      ],
+      "fetched_at": "2026-12-25T17:44:19Z"
+    },
+    "tec_supplement_2": {
+      "bvid": "BV1tpmmzSEuf",
+      "aid": 117795652240372,
+      "title": "20261216PEL刺激杯突围赛，主视角TEC（体坛），首发白小纯、king、咚咚、33（含弹幕，主播西门风）,从第二场开始更",
+      "owner": "蓝采荷田田",
+      "pubdate": 1797419830,
+      "total_duration_sec": 5737,
+      "page_count": 5,
+      "pages": [
+        {
+          "page": 1,
+          "cid": 44502418382,
+          "part": "第二场（苟住就是胜利！）",
+          "duration_sec": 1427,
+          "width": 1514,
+          "height": 878,
+          "url": "https://www.bilibili.com/video/BV1tpmmzSEuf/?p=1"
+        },
+        {
+          "page": 2,
+          "cid": 44503141420,
+          "part": "第三场（命苦呜呜呜，被夹击了）",
+          "duration_sec": 1107,
+          "width": 1516,
+          "height": 882,
+          "url": "https://www.bilibili.com/video/BV1tpmmzSEuf/?p=2"
+        },
+        {
+          "page": 3,
+          "cid": 44504187305,
+          "part": "第四场（太命苦了太命苦了，呜呜呜，我求你们，蠕进去吧）",
+          "duration_sec": 1322,
+          "width": 1512,
+          "height": 876,
+          "url": "https://www.bilibili.com/video/BV1tpmmzSEuf/?p=3"
+        },
+        {
+          "page": 4,
+          "cid": 44504843762,
+          "part": "第五场（速溶。。。。。。）",
+          "duration_sec": 618,
+          "width": 1524,
+          "height": 872,
+          "url": "https://www.bilibili.com/video/BV1tpmmzSEuf/?p=4"
+        },
+        {
+          "page": 5,
+          "cid": 44506024569,
+          "part": "第六场（哭了。。。）",
+          "duration_sec": 1263,
+          "width": 1514,
+          "height": 874,
+          "url": "https://www.bilibili.com/video/BV1tpmmzSEuf/?p=5"
+        }
+      ],
+      "fetched_at": "2026-12-25T17:44:19Z"
+    }
+  }
+}
