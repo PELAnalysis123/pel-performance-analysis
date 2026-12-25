@@ -78,7 +78,7 @@ def build_part1() -> Path:
     draw.rectangle((PAD + 26, y + 28, PAD + 34, y + 80), fill=ACCENT)
     draw.text((PAD + 48, y + 22), "PEL 2026 刺激杯突围赛首轮", font=f_bold(40), fill=TEXT)
     draw_rounded(draw, (W - PAD - 108, y + 26, W - PAD - 24, y + 66), 12, SUBCARD, ACCENT, 2)
-    draw.text((W - PAD - 88, y + 32), "1 / 2", font=f_bold(22), fill=ACCENT)
+    draw.text((W - PAD - 88, y + 32), "1 / 3", font=f_bold(22), fill=ACCENT)
     draw.text((PAD + 48, y + 76), "三名架枪／自由人选手 8 局过程数据定量对比", font=f_bold(28), fill=ACCENT)
     draw.text((PAD + 48, y + 122), "对象：TEC·33Svan  vs  4AM·mingskr  vs  JDG·Paraboy", font=f_reg(23), fill=TEXT)
     draw.text((PAD + 48, y + 160), "来源：B 站 720p 原始主队流（R04–R06, R08–R12）· 逐秒 HUD 扫描 + 视觉复核", font=f_reg(19), fill=MUTED)
@@ -181,7 +181,7 @@ def build_part2() -> Path:
     draw.text((PAD + 48, y + 20), "PEL 2026 刺激杯突围赛首轮 · 过程拆解与视觉实证", font=f_bold(30), fill=TEXT)
     draw.text((PAD + 48, y + 64), "TEC·33Svan vs 4AM·mingskr vs JDG·Paraboy（全 8 局）", font=f_reg(20), fill=MUTED)
     draw_rounded(draw, (W - PAD - 108, y + 32, W - PAD - 24, y + 72), 12, SUBCARD, ACCENT, 2)
-    draw.text((W - PAD - 88, y + 38), "2 / 2", font=f_bold(22), fill=ACCENT)
+    draw.text((W - PAD - 88, y + 38), "2 / 3", font=f_bold(22), fill=ACCENT)
     y += 128
 
     # Section 3: Process Breakdown
@@ -213,7 +213,7 @@ def build_part2() -> Path:
     ev2 = ROOT_DIR / "evidence/R12/TEC/R12_TEC_lineup_DNP_verify.jpg"
     im1_h = int(Image.open(ev1).height * ((CW - 52) / Image.open(ev1).width)) if ev1.exists() else 0
     im2_h = int(Image.open(ev2).height * ((CW - 52) / Image.open(ev2).width)) if ev2.exists() else 0
-    ev_card_h = 84 + (im1_h + 48 if im1_h else 0) + (im2_h + 48 if im2_h else 0)
+    ev_card_h = 114 + (im1_h + 48 if im1_h else 0) + (im2_h + 48 if im2_h else 0)
     draw_rounded(draw, (PAD, y, W - PAD, y + ev_card_h), 20, CARD, BORDER, 2)
     draw.text((PAD + 26, y + 22), "四、关键过程视觉实证样本（完整 33 组见在线交互报告）", font=f_bold(27), fill=TEXT)
     ey = y + 72
@@ -224,16 +224,9 @@ def build_part2() -> Path:
     if ev2.exists():
         draw.text((PAD + 26, ey), "样本 B：R12 荣都收官局 TEC 首发阵容核实（33Svan 未出场记为 DNP，由 TEC·路飞替补）", font=f_reg(18), fill=MUTED)
         ey += 28
-        ey += paste_fit(img, ev2, PAD + 26, ey, CW - 52) + 18
-    y += ev_card_h + 24
-
-    # Footer with GitHub Pages URL
-    draw_rounded(draw, (PAD, y, W - PAD, y + 204), 20, (14, 30, 52), ACCENT, 2)
-    draw.text((PAD + 26, y + 20), "完整交互式数据看板 & 全部 33 组高清证据帧（GitHub Pages 在线浏览）", font=f_bold(23), fill=ACCENT)
-    draw.text((PAD + 26, y + 62), "https://pelanalysis123.github.io/pel-performance-analysis/", font=f_bold(25), fill=TEXT)
-    draw.text((PAD + 26, y + 108), "开源代码与全套 CSV 数据集：GitHub 搜索 PELAnalysis123/pel-performance-analysis", font=f_reg(19), fill=MUTED)
-    draw.text((PAD + 26, y + 146), "说明：本研究仅覆盖 2026 刺激杯突围赛首轮 8 局公开主队流，聚焦可验证数据与技战术讨论。", font=f_reg(18), fill=MUTED)
-    y += 240
+        ey += paste_fit(img, ev2, PAD + 26, ey, CW - 52) + 20
+    draw.text((PAD + 26, ey), "左滑查看图 3：GitHub Pages 在线交互看板实拍预览与访问网址 →", font=f_reg(19), fill=ACCENT)
+    y += ev_card_h + 36
 
     final = img.crop((0, 0, W, y))
     out_repo = ROOT_DIR / "reports/XHS_PEL_Part2_Process_Evidence.png"
@@ -243,6 +236,62 @@ def build_part2() -> Path:
     return out_repo
 
 
+def build_part3() -> Path:
+    W, PAD = 1080, 42
+    CW = W - 2 * PAD
+    img = Image.new("RGB", (W, 2400), BG)
+    draw = ImageDraw.Draw(img)
+    y = 38
+
+    # Header (3/3)
+    draw_rounded(draw, (PAD, y, W - PAD, y + 116), 18, CARD, BORDER, 2)
+    draw.rectangle((PAD + 26, y + 26, PAD + 34, y + 86), fill=ACCENT)
+    draw.text((PAD + 48, y + 20), "在线交互式数据看板实拍预览", font=f_bold(34), fill=TEXT)
+    draw.text((PAD + 48, y + 68), "支持 8 局 / 共同 7 局切换、选手筛选、33 组高清证据图点击放大与审计附录", font=f_reg(19), fill=MUTED)
+    draw_rounded(draw, (W - PAD - 108, y + 36, W - PAD - 24, y + 76), 12, SUBCARD, ACCENT, 2)
+    draw.text((W - PAD - 88, y + 42), "3 / 3", font=f_bold(22), fill=ACCENT)
+    y += 138
+
+    shot1 = ROOT_DIR / "data/intermediate/dashboard_shots/shot_top.png"
+    shot2 = ROOT_DIR / "data/intermediate/dashboard_shots/shot_evidence.png"
+
+    # Preview Card 1: Top Interactive Dashboard
+    s1_w = CW - 44
+    s1_h = int(Image.open(shot1).height * (s1_w / Image.open(shot1).width))
+    # Cap height cleanly so Part 3 stays ~3:4-1:1.5 mobile-friendly
+    c1_h = 74 + s1_h + 22
+    draw_rounded(draw, (PAD, y, W - PAD, y + c1_h), 18, CARD, BORDER, 2)
+    draw.text((PAD + 22, y + 18), "视图 1：多维筛选看板（全 8 局 / 共同 7 局敏感性 / 单局 / 单选手联动）", font=f_bold(22), fill=ACCENT)
+    paste_fit(img, shot1, PAD + 22, y + 60, s1_w)
+    draw.rectangle((PAD + 22, y + 60, PAD + 22 + s1_w, y + 60 + s1_h), outline=BORDER, width=2)
+    y += c1_h + 20
+
+    # Preview Card 2: Clickable Evidence Gallery
+    s2_h = int(Image.open(shot2).height * (s1_w / Image.open(shot2).width))
+    c2_h = 74 + s2_h + 22
+    draw_rounded(draw, (PAD, y, W - PAD, y + c2_h), 18, CARD, BORDER, 2)
+    draw.text((PAD + 22, y + 18), "视图 2：全部 33 组射击窗口证据图库（网页内任意缩略图支持点击高清放大）", font=f_bold(22), fill=ACCENT)
+    paste_fit(img, shot2, PAD + 22, y + 60, s1_w)
+    draw.rectangle((PAD + 22, y + 60, PAD + 22 + s1_w, y + 60 + s2_h), outline=BORDER, width=2)
+    y += c2_h + 22
+
+    # Prominent Footer with GitHub Pages URL
+    draw_rounded(draw, (PAD, y, W - PAD, y + 204), 20, (14, 30, 52), ACCENT, 2)
+    draw.text((PAD + 26, y + 20), "浏览器打开即可交互查看（无需下载，电脑/手机均可访问）", font=f_bold(23), fill=ACCENT)
+    draw.text((PAD + 26, y + 62), "https://pelanalysis123.github.io/pel-performance-analysis/", font=f_bold(25), fill=TEXT)
+    draw.text((PAD + 26, y + 108), "开源代码与全套 CSV 数据集：GitHub 搜索 PELAnalysis123/pel-performance-analysis", font=f_reg(19), fill=MUTED)
+    draw.text((PAD + 26, y + 146), "说明：本研究仅覆盖 2026 刺激杯突围赛首轮 8 局公开主队流，聚焦可验证数据与技战术讨论。", font=f_reg(18), fill=MUTED)
+    y += 238
+
+    final = img.crop((0, 0, W, y))
+    out_repo = ROOT_DIR / "reports/XHS_PEL_Part3_Dashboard_Preview.png"
+    final.save(out_repo, format="PNG", optimize=True)
+    final.save(ART_DIR / out_repo.name, format="PNG", optimize=True)
+    print(f"Saved Part 3: {out_repo} ({final.width}x{final.height}, {out_repo.stat().st_size//1024} KB)")
+    return out_repo
+
+
 if __name__ == "__main__":
     build_part1()
     build_part2()
+    build_part3()
