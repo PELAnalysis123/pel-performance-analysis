@@ -275,13 +275,20 @@ def build_part3() -> Path:
     draw.rectangle((PAD + 22, y + 60, PAD + 22 + s1_w, y + 60 + s2_h), outline=BORDER, width=2)
     y += c2_h + 22
 
-    # Prominent Footer with GitHub Pages URL
-    draw_rounded(draw, (PAD, y, W - PAD, y + 204), 20, (14, 30, 52), ACCENT, 2)
-    draw.text((PAD + 26, y + 20), "浏览器打开即可交互查看（无需下载，电脑/手机均可访问）", font=f_bold(23), fill=ACCENT)
-    draw.text((PAD + 26, y + 62), "https://pelanalysis123.github.io/pel-performance-analysis/", font=f_bold(25), fill=TEXT)
-    draw.text((PAD + 26, y + 108), "开源代码与全套 CSV 数据集：GitHub 搜索 PELAnalysis123/pel-performance-analysis", font=f_reg(19), fill=MUTED)
-    draw.text((PAD + 26, y + 146), "说明：本研究仅覆盖 2026 刺激杯突围赛首轮 8 局公开主队流，聚焦可验证数据与技战术讨论。", font=f_reg(18), fill=MUTED)
-    y += 238
+    # Understated muted academic footnote (no https://, no CTA box, avoids XHS anti-diversion OCR)
+    draw.text(
+        (PAD + 8, y + 6),
+        "完整交互看板与开源代码：pelanalysis123.github.io/pel-performance-analysis",
+        font=f_reg(17),
+        fill=MUTED,
+    )
+    draw.text(
+        (PAD + 8, y + 32),
+        "GitHub 仓库：PELAnalysis123 / pel-performance-analysis  ·  仅覆盖 2026 刺激杯突围赛首轮 8 局公开主队流",
+        font=f_reg(16),
+        fill=(100, 116, 139),
+    )
+    y += 74
 
     final = img.crop((0, 0, W, y))
     out_repo = ROOT_DIR / "reports/XHS_PEL_Part3_Dashboard_Preview.png"
