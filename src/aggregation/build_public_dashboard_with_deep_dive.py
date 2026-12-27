@@ -63,6 +63,7 @@ def main() -> None:
     ve3 = pd.read_csv(PUB_DIR / "all_rounds_validated_events_3players.csv")
 
     loadout_df = pd.read_csv(PUB_DIR / "deep_loadout_audit.csv")
+    tec_lo_df = pd.read_csv(PUB_DIR / "deep_tec_intrateam_loadout.csv")
     b4_df = pd.read_csv(PUB_DIR / "deep_b4_support_audit.csv")
     vs_df = pd.read_csv(PUB_DIR / "deep_vehicle_spray_audit.csv")
     def_df = pd.read_csv(PUB_DIR / "deep_defense_cases.csv")
@@ -78,7 +79,7 @@ def main() -> None:
     sum_all = compute_summary(pm3, sw3, round_subset=None)
     sum_c7 = compute_summary(pm3, sw3, round_subset=["R04", "R05", "R06", "R08", "R09", "R10", "R11"])
 
-    # Compute Loadout summary per player
+    # Compute Loadout summary per player (8x yellow-bar verified)
     loadout_sum = []
     for p in ["33Svan", "mingskr", "Paraboy"]:
         sub = loadout_df[(loadout_df["player"] == p) & (loadout_df["loadout_observable"] == True)]
@@ -86,9 +87,12 @@ def main() -> None:
         if n == 0:
             continue
         team = str(sub["team"].iloc[0])
-        h_avg = round(pd.to_numeric(sub["helmet_lvl"], errors="coerce").mean(), 2)
-        v_avg = round(pd.to_numeric(sub["vest_lvl"], errors="coerce").mean(), 2)
-        lv3_full = int(((pd.to_numeric(sub["helmet_lvl"], errors="coerce") == 3) & (pd.to_numeric(sub["vest_lvl"], errors="coerce") == 3)).sum())
+        h_s = pd.to_numeric(sub["helmet_lvl"], errors="coerce")
+        v_s = pd.to_numeric(sub["vest_lvl"], errors="coerce")
+        h_avg = round(h_s.mean(), 2)
+        v_avg = round(v_s.mean(), 2)
+        lv3_full = int(((h_s == 3) & (v_s == 3)).sum())
+        lv3_any = int(((h_s == 3) | (v_s == 3)).sum())
         dmr_n = int((sub["has_dmr_or_sniper"] == True).sum())
         dbs_n = int((sub["has_dbs_or_lmg"] == True).sum())
         opt_n = int((sub["has_high_optics"] == True).sum())
@@ -100,10 +104,30 @@ def main() -> None:
             "team": team, "player": p, "obs_rounds": n,
             "avg_gear_score": g_avg, "avg_armor": f"{h_avg} / {v_avg}",
             "full_lv3_pct": round(100.0 * lv3_full / n, 1), "full_lv3_str": f"{lv3_full}/{n}",
+            "any_lv3_pct": round(100.0 * lv3_any / n, 1), "any_lv3_str": f"{lv3_any}/{n}",
             "dmr_pct": round(100.0 * dmr_n / n, 1), "dmr_str": f"{dmr_n}/{n}",
             "dbs_pct": round(100.0 * dbs_n / n, 1), "dbs_str": f"{dbs_n}/{n}",
             "opt_str": f"{opt_n}/{n}", "dmg_per_gear": dmg_per_gear,
         })
+
+    # Compute TEC intra-team loadout summary (R04-R11, 7 rounds, 8x yellow-bar verified)
+    tec_sum = []
+    for p in ["King", "33Svan", "咚咚", "白小纯"]:
+        sub = tec_lo_df[tec_lo_df["player"] == p]
+        n = len(sub)
+        any3 = int((sub["has_any_lv3"] == True).sum())
+        dmr_n = int((sub["has_dmr"] == True).sum())
+        sg_n = int((sub["has_dbs_or_shotgun"] == True).sum())
+        d2_sub = sub[sub["round_id"].isin(["R08", "R09", "R10", "R11"])]
+        d2_dmr = int((d2_sub["has_dmr"] == True).sum())
+        tec_sum.append({
+            "player": p, "rounds": n,
+            "any_lv3_str": f"{any3}/{n}", "any_lv3_pct": round(100.0 * any3 / n, 1) if n else 0.0,
+            "dmr_str": f"{dmr_n}/{n}", "dmr_pct": round(100.0 * dmr_n / n, 1) if n else 0.0,
+            "d2_dmr_str": f"{d2_dmr}/{len(d2_sub)}",
+            "sg_str": f"{sg_n}/{n}",
+        })
+    tec_8x_b64 = encode_img("evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg", max_width=1200, quality=72)
 
     # Compute B4 summary per player
     b4_sum = []
@@ -260,24 +284,42 @@ def main() -> None:
   </div>
 
   <!-- ================= NEW DEEP-DIVE ANALYTICS SECTION ================= -->
-  <h2 id="sec-deep-loadout">二、深度专题 1：装备资源投入 vs 伤害产出（全 8 局 HUD 审计）</h2>
+  <h2 id="sec-deep-loadout">二、深度专题 1：装备资源投入 vs 伤害产出（全 8 局 8x 像素核验）</h2>
   <div class="note-box">
-    <b>口径说明</b>：逐局视觉核查中后期稳态交战前 HUD 防具（1–3 级头/甲）、主副枪、高倍镜（≥4x）与投掷物。装备综合分 = 头盔等级 + 护甲等级 + 连狙/栓狙(2) + 高倍镜(1.5) + DBS/机枪(1)，满分 10.5。R08 mingskr 无 POV 与 R12 33Svan DNP 均严格剔除。
+    <b>口径说明</b>：逐局对 HUD 头盔/防弹衣右下角黄色等级条进行 <b>8x 像素放大核验</b>（2 条黄杠 = 2 级，3 条黄杠 = 3 级），并同步记录主副枪、高倍镜（≥4x）与投掷物。装备综合分 = 头盔等级 + 护甲等级 + 连狙/栓狙(2) + 高倍镜(1.5) + DBS/机枪(1)，满分 10.5。R08 mingskr 无 POV 与 R12 33Svan DNP 均严格剔除。
   </div>
   <div class="card">
-    <div class="section-title">三人装备结构与每点装备分伤害转化对比</div>
+    <div class="section-title">三人装备结构与每点装备分伤害转化对比（8x 像素复核口径）</div>
     <div style="overflow-x:auto;">
       <table>
         <thead>
-          <tr><th>选手</th><th>可观测局</th><th>满三级套占比 (H3+V3)</th><th>平均头/甲等级</th><th>连狙携带率</th><th>DBS/机枪携带率</th><th>高倍镜 (≥4x)</th><th>平均装备分</th><th>每点装备分伤害</th></tr>
+          <tr><th>选手</th><th>可观测局</th><th>含三级防具 (头3或甲3)</th><th>平均头/甲等级</th><th>连狙携带率</th><th>DBS/机枪携带率</th><th>高倍镜 (≥4x)</th><th>平均装备分</th><th>每点装备分伤害</th></tr>
         </thead>
         <tbody id="loSumBody"></tbody>
       </table>
     </div>
   </div>
   <div class="grid" style="grid-template-columns:1fr 1fr; margin-bottom:0;">
-    <div class="card"><div class="section-title">满三级套占比对比（头3 + 甲3）</div><div class="bars" id="lv3Bars"></div></div>
+    <div class="card"><div class="section-title">连狙（MK12/Mini14）携带率对比</div><div class="bars" id="lv3Bars"></div></div>
     <div class="card"><div class="section-title">每 1 点装备分对应伤害（装备投入产出比）</div><div class="bars" id="gearEffBars"></div></div>
+  </div>
+  <div class="card">
+    <div class="section-title">TEC 队内 4 人装备与护甲分配对照（R04–R11 共 28 人局 · 8x 黄杠像素核验）</div>
+    <div class="note-box" style="margin-bottom:10px;">
+      <b>队内核验结论</b>：经 8x 像素放大核查，TEC 队内并无「将三级防具优先让给 33Svan」现象（33Svan 7 局全为 2 级头 + 2 级甲，含三级防具 0/7；其余 3 名队友各为 2/7 三级甲）。真正形成结构差异的是武器分工：Day 2（R08–R11）TEC 队内连狙由白小纯（4/4，含 3 局 6 倍）与 King（2/4）承担，而 33Svan 全 7 局仅在 R05 携带 1 次连狙（8x MK12/Mini14，该局亦为其最高伤害 313），其余 6 局均携带 M416 + DBS / 步枪近战配置。
+    </div>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>TEC 选手</th><th>统计局数</th><th>含三级防具 (头3或甲3)</th><th>全 7 局连狙携带率</th><th>Day 2 (R08–R11) 连狙</th><th>霰弹 / DBS 携带局数</th></tr>
+        </thead>
+        <tbody id="tecSumBody"></tbody>
+      </table>
+    </div>
+    <div style="margin-top:10px;">
+      <img class="ev-thumb" style="width:320px;" src="{tec_8x_b64}" alt="TEC 28人局8x防具核验图" onclick="openLightbox(this.src, 'TEC 队内 4 人 R04-R11 共 28 人局防具黄杠 8x 像素核验图')" />
+      <div style="color:#94a3b8;font-size:0.76rem;margin-top:4px;">点击放大查看全部 28 人局 HUD 头盔/护甲黄色等级条（2 杠=二级，3 杠=三级）。</div>
+    </div>
   </div>
   <details>
     <summary>展开查看逐局 24 选手局装备审计明细表（deep_loadout_audit.csv）</summary>
@@ -388,6 +430,7 @@ const SW = {json.dumps(sw_recs, ensure_ascii=False)};
 const VE = {json.dumps(ve_recs, ensure_ascii=False)};
 const LO_SUM = {json.dumps(loadout_sum, ensure_ascii=False)};
 const LO_DET = {json.dumps(lo_recs, ensure_ascii=False)};
+const TEC_SUM = {json.dumps(tec_sum, ensure_ascii=False)};
 const B4_SUM = {json.dumps(b4_sum, ensure_ascii=False)};
 const B4_DET = {json.dumps(b4_recs, ensure_ascii=False)};
 const VS_DET = {json.dumps(vs_recs, ensure_ascii=False)};
@@ -449,12 +492,12 @@ function render() {{
       <td style="font-size:0.78rem;">${{fmt(r.zero_dmg_attribution || r.notes)}}</td>
     </tr>`).join("");
 
-  // Deep 1: Loadout
+  // Deep 1: Loadout (8x yellow-bar verified)
   document.getElementById("loSumBody").innerHTML = filtP(LO_SUM).map(r => `
     <tr>
       <td><b style="color:${{COLORS[r.player]}}">${{r.team}}·${{r.player}}</b></td>
       <td>${{r.obs_rounds}}</td>
-      <td><b>${{r.full_lv3_pct}}%</b> (${{r.full_lv3_str}})</td>
+      <td><b>${{r.any_lv3_pct}}%</b> (${{r.any_lv3_str}})</td>
       <td>${{r.avg_armor}}</td>
       <td><b>${{r.dmr_pct}}%</b> (${{r.dmr_str}})</td>
       <td><b>${{r.dbs_pct}}%</b> (${{r.dbs_str}})</td>
@@ -465,13 +508,23 @@ function render() {{
 
   document.getElementById("lv3Bars").innerHTML = LO_SUM.map(r => `
     <div class="bar-row"><div>${{r.team}}·${{r.player}}</div>
-    <div class="bar-track"><div class="bar-fill" style="width:${{Math.max(4, r.full_lv3_pct)}}%;background:${{COLORS[r.player]}};"></div></div>
-    <div><b>${{r.full_lv3_pct}}% (${{r.full_lv3_str}})</b></div></div>`).join("");
+    <div class="bar-track"><div class="bar-fill" style="width:${{Math.max(4, r.dmr_pct)}}%;background:${{COLORS[r.player]}};"></div></div>
+    <div><b>${{r.dmr_pct}}% (${{r.dmr_str}})</b></div></div>`).join("");
 
   document.getElementById("gearEffBars").innerHTML = LO_SUM.map(r => `
     <div class="bar-row"><div>${{r.team}}·${{r.player}}</div>
     <div class="bar-track"><div class="bar-fill" style="width:${{Math.max(4, 100*r.dmg_per_gear/68)}}%;background:${{COLORS[r.player]}};"></div></div>
     <div><b>${{r.dmg_per_gear}} 伤/分</b></div></div>`).join("");
+
+  document.getElementById("tecSumBody").innerHTML = TEC_SUM.map(r => `
+    <tr>
+      <td><b style="color:${{r.player==='33Svan'?'#ef4444':'#e2e8f0'}}">TEC·${{r.player}}</b></td>
+      <td>${{r.rounds}}</td>
+      <td><b>${{r.any_lv3_pct}}%</b> (${{r.any_lv3_str}})</td>
+      <td><b>${{r.dmr_pct}}%</b> (${{r.dmr_str}})</td>
+      <td>${{r.d2_dmr_str}}</td>
+      <td>${{r.sg_str}}</td>
+    </tr>`).join("");
 
   document.getElementById("loDetailBody").innerHTML = filtRP(LO_DET).map(r => `
     <tr>

@@ -1,0 +1,29 @@
+round_id,player,slot,helmet_lvl,vest_lvl,primary_weapon,secondary_weapon,has_dmr,has_dbs_or_shotgun,sample_hud_damage,evidence_path,notes,has_any_lv3,full_lv3
+R04,King,0,2,2,M416,Shotgun,False,True,0.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2.,False,False
+R04,33Svan,1,2,2,M416,DBS,False,True,0.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2; M416(3x) + DBS(14/40).,False,False
+R04,咚咚,2,2,2,AR,Shotgun,False,True,137.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2.,False,False
+R04,白小纯,3,2,2,M416,DBS,False,True,119.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2; M416 + DBS(14/28).,False,False
+R05,King,0,2,3,AR,Shotgun,False,True,,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V3 (3 yellow vest bars).,True,False
+R05,33Svan,1,2,2,MK12/Mini14,DBS,True,True,313.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,"8x yellow-bar verified: H2+V2; sole DMR round (8x MK12/Mini14 + DBS), tournament-high 313 dmg.",False,False
+R05,咚咚,2,2,3,M416,S12K,False,True,,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V3 (3 yellow vest bars).,True,False
+R05,白小纯,3,2,3,AR,Shotgun,False,True,159.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V3 (3 yellow vest bars).,True,False
+R06,King,0,2,2,AR,Shotgun,False,True,173.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2.,False,False
+R06,33Svan,1,2,2,M416,DBS,False,True,72.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2; M416(3x) + DBS.,False,False
+R06,咚咚,2,2,3,M416,S12K,False,True,474.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,"8x yellow-bar verified: H2+V3 (3 yellow vest bars); 2 elims, 474 dmg.",True,False
+R06,白小纯,3,2,2,M416,DBS,False,True,371.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2; 371 dmg.,False,False
+R08,King,0,2,2,M416,MK12/Mini14,True,False,187.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2; carried DMR (21-rd mag).,False,False
+R08,33Svan,1,2,2,M416,Beryl M762,False,False,80.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2; M416(3x) + Beryl (held M249 mid-game).,False,False
+R08,咚咚,2,2,2,AR,S12K,False,True,192.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,"8x yellow-bar verified: H2+V2; 2 elims, 192 dmg.",False,False
+R08,白小纯,3,2,2,MK12/Mini14,AR,True,False,174.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2; carried 6x DMR (21/140) + AR.,False,False
+R09,King,0,2,3,AR,Shotgun/SMG,False,False,118.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V3 (3 yellow vest bars).,True,False
+R09,33Svan,1,2,2,M416,DBS,False,True,216.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2; M416(6x) + DBS.,False,False
+R09,咚咚,2,2,2,M416,S12K,False,True,262.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2; 262 dmg.,False,False
+R09,白小纯,3,2,3,MK12/Mini14,DBS,True,True,72.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V3 (3 yellow vest bars); carried 6x DMR (21/102) + DBS.,True,False
+R10,King,0,2,2,AR,Shotgun,False,True,,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2.,False,False
+R10,33Svan,1,2,2,M416,DBS,False,True,155.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2; M416(4x) + DBS.,False,False
+R10,咚咚,2,2,2,AR,DBS,False,True,,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2; early-mid steady state.,False,False
+R10,白小纯,3,2,2,AR,MK12/Mini14,True,False,29.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2; carried DMR (21/228).,False,False
+R11,King,0,2,2,AR,MK12/Mini14,True,False,,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2; carried DMR (21-rd mag).,False,False
+R11,33Svan,1,2,2,M416,DBS,False,True,82.0,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2; M416 + DBS.,False,False
+R11,咚咚,2,2,2,AR,S12K,False,True,,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2.,False,False
+R11,白小纯,3,2,2,MK12/Mini14,M416,True,False,,evidence/deep_audit/tec_intrateam/TEC_all28_armor_8x.jpg,8x yellow-bar verified: H2+V2; carried 6x DMR (21/205) + M416.,False,False
