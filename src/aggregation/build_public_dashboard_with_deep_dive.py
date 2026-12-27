@@ -303,24 +303,6 @@ def main() -> None:
     <div class="card"><div class="section-title">连狙（MK12/Mini14）携带率对比</div><div class="bars" id="lv3Bars"></div></div>
     <div class="card"><div class="section-title">每 1 点装备分对应伤害（装备投入产出比）</div><div class="bars" id="gearEffBars"></div></div>
   </div>
-  <div class="card">
-    <div class="section-title">TEC 队内 4 人装备与护甲分配对照（R04–R11 共 28 人局 · 8x 黄杠像素核验）</div>
-    <div class="note-box" style="margin-bottom:10px;">
-      <b>队内核验与口径边界</b>：所有 6 次队友三级甲观测均采样自 <b>TEC 4 人满编存活阶段</b>（排除早死舔包偏差）。8x 像素核验显示：TEC 队内并无「三级防具优先让给 33Svan」现象（33Svan 全 7 局为 2 级头 + 2 级甲，含三级防具 0/7；其余 3 名队友各为 2/7 三级甲）。武器分工上，Day 1（R04–R06）仅 R05 由 33Svan 携带连狙（313 伤），Day 2（R08–R11）则连续 4 局改由白小纯（4/4，含 3 局 6 倍）与 King（2/4）携带连狙、33Svan（0/4）持近战步枪/DBS。<b>论证边界说明</b>：武器分工变化仅作客观战术背景呈现（不做主观归因）；核心执行对比锚定在下方专题 2（B4 队友交战主动支援率）与专题 4（近点防守首枪开火率）。
-    </div>
-    <div style="overflow-x:auto;">
-      <table>
-        <thead>
-          <tr><th>TEC 选手</th><th>统计局数</th><th>含三级防具 (头3或甲3)</th><th>全 7 局连狙携带率</th><th>Day 2 (R08–R11) 连狙</th><th>霰弹 / DBS 携带局数</th></tr>
-        </thead>
-        <tbody id="tecSumBody"></tbody>
-      </table>
-    </div>
-    <div style="margin-top:10px;">
-      <img class="ev-thumb" style="width:320px;" src="{tec_8x_b64}" alt="TEC 28人局8x防具核验图" onclick="openLightbox(this.src, 'TEC 队内 4 人 R04-R11 共 28 人局防具黄杠 8x 像素核验图')" />
-      <div style="color:#94a3b8;font-size:0.76rem;margin-top:4px;">点击放大查看全部 28 人局 HUD 头盔/护甲黄色等级条（2 杠=二级，3 杠=三级）。</div>
-    </div>
-  </div>
   <details>
     <summary>展开查看逐局 24 选手局装备审计明细表（deep_loadout_audit.csv）</summary>
     <div style="margin-top:12px; overflow-x:auto;">
@@ -515,16 +497,6 @@ function render() {{
     <div class="bar-row"><div>${{r.team}}·${{r.player}}</div>
     <div class="bar-track"><div class="bar-fill" style="width:${{Math.max(4, 100*r.dmg_per_gear/68)}}%;background:${{COLORS[r.player]}};"></div></div>
     <div><b>${{r.dmg_per_gear}} 伤/分</b></div></div>`).join("");
-
-  document.getElementById("tecSumBody").innerHTML = TEC_SUM.map(r => `
-    <tr>
-      <td><b style="color:${{r.player==='33Svan'?'#ef4444':'#e2e8f0'}}">TEC·${{r.player}}</b></td>
-      <td>${{r.rounds}}</td>
-      <td><b>${{r.any_lv3_pct}}%</b> (${{r.any_lv3_str}})</td>
-      <td><b>${{r.dmr_pct}}%</b> (${{r.dmr_str}})</td>
-      <td>${{r.d2_dmr_str}}</td>
-      <td>${{r.sg_str}}</td>
-    </tr>`).join("");
 
   document.getElementById("loDetailBody").innerHTML = filtRP(LO_DET).map(r => `
     <tr>
