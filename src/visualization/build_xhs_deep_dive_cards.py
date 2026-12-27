@@ -232,7 +232,7 @@ def build_card3_loadout_vehicle() -> Path:
     y += 170
 
     # Block 1: Loadout & Gear-to-Damage (8x verified)
-    draw_rounded(draw, (PAD, y, W - PAD, y + 535), 20, CARD, BORDER, 2)
+    draw_rounded(draw, (PAD, y, W - PAD, y + 552), 20, CARD, BORDER, 2)
     draw.text((PAD + 26, y + 20), "一、三人装备结构与「每点装备分伤害转化」（8x 像素复核）", font=f_bold(25), fill=TEXT)
     draw.text((PAD + 26, y + 58), "装备分 = 头盔 + 护甲 + 连狙(2) + 高倍镜(1.5) + DBS/机枪(1)，R08 mingskr 缺失与 R12 33Svan DNP 剔除", font=f_reg(17), fill=MUTED)
 
@@ -272,8 +272,9 @@ def build_card3_loadout_vehicle() -> Path:
         draw.text((bx0 + bw + 14, ty + 4), f"{val:.2f} 伤/分", font=f_bold(20), fill=col)
         ty += 46
 
-    draw.text((PAD + 26, ty + 8), "客观说明：33Svan 在装备分归一化后，每点装备分伤害仍不到 mingskr 的一半、约为 Paraboy 的 1/3。", font=f_reg(17), fill=MUTED)
-    y += 558
+    draw.text((PAD + 26, ty + 4), "赛场机制注：三级防具在 PEL 属低概率稀有物资，中后期多经由空投或淘汰对手舔包升级；", font=f_reg(17), fill=MUTED)
+    draw.text((PAD + 26, ty + 28), "即便按真实装备分归一化（已扣除防具差异），33Svan 每点装备分仍仅产出 22.67 伤害（约 Paraboy 的 1/3）。", font=f_reg(17), fill=TEXT)
+    y += 574
 
     # Block 2: Vehicle Spray & 0-dmg Sweep
     draw_rounded(draw, (PAD, y, W - PAD, y + 530), 20, CARD, BORDER, 2)
