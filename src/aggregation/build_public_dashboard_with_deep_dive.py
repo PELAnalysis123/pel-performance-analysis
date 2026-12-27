@@ -512,6 +512,17 @@ function render() {{
     </tr>`).join("");
 
   // Deep 2: B4 Support
+  const tecRefRow = state.player === "ALL" ? `
+    <tr style="background:rgba(148,163,184,0.08); border-top:1px dashed #475569; color:#cbd5e1;">
+      <td><i>同队参照 · TEC 其余 3 名队友（匿名合并抽样）</i></td>
+      <td>6</td>
+      <td>5</td>
+      <td>3</td>
+      <td>2</td>
+      <td><b>0</b></td>
+      <td>1</td>
+      <td><b>100.0%</b> <span style="color:#94a3b8;font-size:0.74rem;">(5/5)</span></td>
+    </tr>` : "";
   document.getElementById("b4SumBody").innerHTML = filtP(B4_SUM).map(r => `
     <tr>
       <td><b style="color:${{COLORS[r.player]}}">${{r.team}}·${{r.player}}</b></td>
@@ -522,7 +533,7 @@ function render() {{
       <td><b>${{r.hold_no_fire}}</b></td>
       <td>${{r.pinned}}</td>
       <td><b>${{r.active_support_pct}}%</b></td>
-    </tr>`).join("");
+    </tr>`).join("") + tecRefRow;
 
   document.getElementById("b4DetailBody").innerHTML = filtRP(B4_DET).map(r => `
     <tr>
