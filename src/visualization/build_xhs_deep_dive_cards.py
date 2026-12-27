@@ -272,7 +272,7 @@ def build_card3_loadout_vehicle() -> Path:
         draw.text((bx0 + bw + 14, ty + 4), f"{val:.2f} 伤/分", font=f_bold(20), fill=col)
         ty += 46
 
-    draw.text((PAD + 26, ty + 4), "赛场机制注：三级防具在 PEL 属低概率稀有物资，中后期多经由空投或淘汰对手舔包升级；", font=f_reg(17), fill=MUTED)
+    draw.text((PAD + 26, ty + 4), "赛场机制注：PEL 电竞模式禁用信号枪/商店且空投仅掉武器，三级防具主要靠落地搜点与淘汰舔包获取；", font=f_reg(17), fill=MUTED)
     draw.text((PAD + 26, ty + 28), "即便按真实装备分归一化（已扣除防具差异），33Svan 每点装备分仍仅产出 22.67 伤害（约 Paraboy 的 1/3）。", font=f_reg(17), fill=TEXT)
     y += 574
 
